@@ -25,7 +25,7 @@ Dark only for v1. No theme toggle, bottom nav, PWA install, emoji or gradients.
 | `--line-2` | `rgba(255,255,255,.16)` |
 | `--accent` / hover | `#23d67f` / `#3fe690` |
 | `--on-accent` | `#04150c` |
-| category hues | games 217 · media 340 · social 190 · tools 28 · security 150 · internet 200 · education 48 · productivity 95 · maps 170 · reading 8 (no violet) |
+| category hues | reading 8 · utility 28 · education 48 · games 75 · productivity 95 · privacy 150 · browsers 185 · social 210 · development 240 · customization 270 · music 300 · media 325 · health 350 |
 
 - Display: Bricolage Grotesque (OFL, self-hosted `public/fonts/`).
 - Body: system-ui stack.

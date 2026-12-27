@@ -4,7 +4,7 @@
   "tagline": "Pixel 11 voice typing and AI writing tools on any Android",
   "description": "PixelBoard is a Gboard-based keyboard that unlocks Google's Gemini \"Rambler\" natural voice typing and the AI writing assistant on any Android phone, alongside smarter spell check, clipboard translation and OCR scan-text.\n\nIt installs as its own package next to stock Gboard, with Material 3 Expressive styling, custom themes and an in-app updater. Some advanced on-device AI features need Pixel hardware; core voice typing and writing tools work across devices.",
   "repo": "https://github.com/Akshayykadam/PixelBoard",
-  "category": "tools",
+  "category": "customization",
   "license": "GPL-3.0",
   "tags": [
     "keyboard",

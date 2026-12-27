@@ -70,6 +70,8 @@ const ICONS = {
   book: '<path d="M4 5a2.5 2.5 0 0 1 2.5-2.5H20v19H6.5A2.5 2.5 0 0 1 4 19z"/><path d="M4 19a2.5 2.5 0 0 1 2.5-2.5H20"/>',
   'check-square': '<rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="m8 12.5 2.8 2.8L16.5 9.5"/>',
   'map-pin': '<path d="M12 21.5s-7-6-7-11.5a7 7 0 0 1 14 0c0 5.5-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.5"/>',
+  music: '<path d="M4 13.5V12a8 8 0 0 1 16 0v1.5"/><rect x="3" y="13" width="4.5" height="6.5" rx="1.8"/><rect x="16.5" y="13" width="4.5" height="6.5" rx="1.8"/>',
+  sliders: '<path d="M4 7h7M15 7h5M4 12h2M10 12h10M4 17h9M17 17h3"/><circle cx="13" cy="7" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="15" cy="17" r="2"/>',
 };
 
 /* One <symbol> per icon, hidden; place once near the top of <body>. */

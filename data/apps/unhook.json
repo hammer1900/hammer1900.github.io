@@ -4,7 +4,7 @@
   "tagline": "The quiet record of the days you stay away",
   "description": "unhook is a quiet record of the days you stay away. Each habit gets its own vessel, split into tanks for its parts (a social media detox might be Instagram, TikTok, X and YouTube), and each tank keeps its own day count.\n\nWhen a slip happens, it empties one tank — the others keep their days. Every slip keeps a short chronicle entry with the date, optional time and reason, and the rank before and after. Nothing is stored as a streak.\n\nExport the raw log whenever you want. No ads, no accounts, no tracking.",
   "repo": "https://github.com/hammer1900/unhook",
-  "category": "productivity",
+  "category": "health",
   "license": "GPL-3.0",
   "tags": [
     "habits",

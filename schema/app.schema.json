@@ -46,16 +46,19 @@
     "category": {
       "type": "string",
       "enum": [
-        "games",
+        "utility",
         "media",
-        "social",
-        "tools",
-        "security",
-        "internet",
-        "education",
         "productivity",
-        "maps",
-        "reading"
+        "music",
+        "customization",
+        "privacy",
+        "social",
+        "development",
+        "reading",
+        "games",
+        "health",
+        "education",
+        "browsers"
       ],
       "description": "One category from the fixed taxonomy in data/categories.json."
     },

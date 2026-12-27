@@ -4,7 +4,7 @@
   "tagline": "See who your apps are talking to, and stop them",
   "description": "TrackerControl shows, app by app, which tracking companies your phone is contacting, and lets you block them.\n\nIt is built on research into how mobile tracking works, and everything happens on the device.",
   "repo": "https://github.com/TrackerControl/tracker-control-android",
-  "category": "security",
+  "category": "privacy",
   "license": "GPL-3.0",
   "tags": [
     "privacy",

@@ -2713,25 +2713,6 @@
    },
    "apkCount": 3
   },
-  "battle-for-wesnoth": {
-   "stars": 7047,
-   "owner": "wesnoth",
-   "createdAt": "2013-04-14T17:13:06Z",
-   "pushedAt": "2026-12-26T21:49:23Z",
-   "archived": false,
-   "hasDiscussions": false,
-   "license": "GPL-2.0",
-   "syncedAt": "2026-12-27T05:54:40.073Z",
-   "icon": "https://raw.githubusercontent.com/wesnoth/wesnoth/master/fastlane/metadata/android/en-US/images/icon.png",
-   "screenshots": [
-    "https://raw.githubusercontent.com/wesnoth/wesnoth/master/fastlane/metadata/android/en-US/images/phoneScreenshots/wesnoth-1.jpg",
-    "https://raw.githubusercontent.com/wesnoth/wesnoth/master/fastlane/metadata/android/en-US/images/phoneScreenshots/wesnoth-2.jpg",
-    "https://raw.githubusercontent.com/wesnoth/wesnoth/master/fastlane/metadata/android/en-US/images/phoneScreenshots/wesnoth-3.jpg",
-    "https://raw.githubusercontent.com/wesnoth/wesnoth/master/fastlane/metadata/android/en-US/images/phoneScreenshots/wesnoth-4.jpg",
-    "https://raw.githubusercontent.com/wesnoth/wesnoth/master/fastlane/metadata/android/en-US/images/phoneScreenshots/wesnoth-5.jpg",
-    "https://raw.githubusercontent.com/wesnoth/wesnoth/master/fastlane/metadata/android/en-US/images/phoneScreenshots/wesnoth-6.jpg"
-   ]
-  },
   "bbq-timer": {
    "stars": 28,
    "owner": "1fish2",
@@ -13900,33 +13881,6 @@
    "apkCount": 3,
    "icon": "https://raw.githubusercontent.com/leanbitlab-org/LtvLauncher/master/fastlane/metadata/android/en-US/images/icon.png"
   },
-  "luanti": {
-   "stars": 14025,
-   "owner": "luanti-org",
-   "createdAt": "2011-08-07T13:48:36Z",
-   "pushedAt": "2026-12-22T11:56:32Z",
-   "archived": false,
-   "hasDiscussions": false,
-   "license": null,
-   "syncedAt": "2026-12-27T05:55:41.940Z",
-   "releaseTag": "5.18.1",
-   "releaseDate": "2026-12-01T16:22:13Z",
-   "apk": {
-    "name": "luanti-5.18.1-arm64-v8a.apk",
-    "url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-arm64-v8a.apk",
-    "size": 17820933
-   },
-   "apkCount": 4,
-   "icon": "https://raw.githubusercontent.com/luanti-org/luanti/master/fastlane/metadata/android/en-US/images/icon.png",
-   "screenshots": [
-    "https://raw.githubusercontent.com/luanti-org/luanti/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
-    "https://raw.githubusercontent.com/luanti-org/luanti/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg",
-    "https://raw.githubusercontent.com/luanti-org/luanti/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg",
-    "https://raw.githubusercontent.com/luanti-org/luanti/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg",
-    "https://raw.githubusercontent.com/luanti-org/luanti/master/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg",
-    "https://raw.githubusercontent.com/luanti-org/luanti/master/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg"
-   ]
-  },
   "ludi": {
    "stars": 96,
    "owner": "mr3y-the-programmer",
@@ -23760,33 +23714,6 @@
     "size": 29737124
    }
   },
-  "shattered-pixel-dungeon": {
-   "stars": 7018,
-   "owner": "00-Evan",
-   "createdAt": "2014-07-31T21:56:31Z",
-   "pushedAt": "2026-12-19T19:34:46Z",
-   "archived": false,
-   "hasDiscussions": false,
-   "license": "GPL-3.0",
-   "syncedAt": "2026-12-27T05:52:26.669Z",
-   "releaseTag": "v4.0.4",
-   "releaseDate": "2026-12-17T05:00:09Z",
-   "apk": {
-    "name": "ShatteredPD-v4.0.4-Android.apk",
-    "url": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.4/ShatteredPD-v4.0.4-Android.apk",
-    "size": 30575830
-   },
-   "apkCount": 2,
-   "icon": "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/icon.png",
-   "screenshots": [
-    "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/phoneScreenshots/1.png",
-    "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/phoneScreenshots/2.png",
-    "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/phoneScreenshots/3.png",
-    "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/phoneScreenshots/4.png",
-    "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/phoneScreenshots/5.png",
-    "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/phoneScreenshots/6.png"
-   ]
-  },
   "shelly-terminal": {
    "stars": 80,
    "owner": "RYOITABASHI",
@@ -27446,32 +27373,6 @@
    "screenshots": [
     "https://raw.githubusercontent.com/tanujnotes/Ultra/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
     "https://raw.githubusercontent.com/tanujnotes/Ultra/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg"
-   ]
-  },
-  "unciv": {
-   "stars": 11775,
-   "owner": "yairm210",
-   "createdAt": "2017-11-21T21:58:12Z",
-   "pushedAt": "2026-12-26T22:12:50Z",
-   "archived": false,
-   "hasDiscussions": true,
-   "license": "MPL-2.0",
-   "syncedAt": "2026-12-27T05:52:47.087Z",
-   "releaseTag": "5.0.10",
-   "releaseDate": "2026-12-26T22:18:27Z",
-   "apk": {
-    "name": "Unciv-signed.apk",
-    "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10/Unciv-signed.apk",
-    "size": 27732257
-   },
-   "icon": "https://raw.githubusercontent.com/yairm210/Unciv/master/fastlane/metadata/android/en-US/images/icon.png",
-   "screenshots": [
-    "https://raw.githubusercontent.com/yairm210/Unciv/master/fastlane/metadata/android/en-US/images/phoneScreenshots/01-WorldScreen.jpg",
-    "https://raw.githubusercontent.com/yairm210/Unciv/master/fastlane/metadata/android/en-US/images/phoneScreenshots/02-CityScreen.jpg",
-    "https://raw.githubusercontent.com/yairm210/Unciv/master/fastlane/metadata/android/en-US/images/phoneScreenshots/03-NationPicker.jpg",
-    "https://raw.githubusercontent.com/yairm210/Unciv/master/fastlane/metadata/android/en-US/images/phoneScreenshots/04-PolicyScreen.jpg",
-    "https://raw.githubusercontent.com/yairm210/Unciv/master/fastlane/metadata/android/en-US/images/phoneScreenshots/05-TechTree.jpg",
-    "https://raw.githubusercontent.com/yairm210/Unciv/master/fastlane/metadata/android/en-US/images/phoneScreenshots/06-DiplomacyScreen.jpg"
    ]
   },
   "uncrack": {

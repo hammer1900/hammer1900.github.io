@@ -65,7 +65,7 @@ Create `data/apps/<id>.json` (one file per app; the filename must match `id`):
   "tagline": "One plain line, at most 80 characters",
   "description": "Two or three short paragraphs, blank line between them.",
   "repo": "https://github.com/owner/repo",
-  "category": "tools",
+  "category": "utility",
   "license": "MIT",
   "platform": "android",
   "tags": ["short", "search", "words"],

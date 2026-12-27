@@ -4,7 +4,7 @@
   "tagline": "A tiny, low-latency remote desktop host over Tailscale or your LAN",
   "description": "TailRemote is a tiny native remote-desktop host: under 0.5 MB, streaming your screen to any browser over your existing Tailscale network or local network — no cloud account, no third-party relay, no big Electron client.\n\nIt uses hardware WebRTC video encoding and peer-to-peer connections, with a web viewer that already runs on a phone, tablet or another computer. This fork adds X11 support alongside macOS, Windows and Omarchy (Arch Linux · Hyprland).\n\nFree and open source under AGPL-3.0.",
   "repo": "https://github.com/iamcheyan/tailremote",
-  "category": "tools",
+  "category": "utility",
   "license": "AGPL-3.0",
   "website": "https://tailremote.com",
   "platform": "linux",

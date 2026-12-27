@@ -222,7 +222,7 @@ const SORTS = [
 
 const PER_PAGE = 24;
 
-/* /apps/ · /apps/updated/2/ · /category/tools/az/3/ */
+/* /apps/ · /apps/updated/2/ · /category/utility/az/3/ */
 function catalogUrl(catId, sortId = 'az', pageNum = 1) {
   const base = !catId ? '/apps/' : `/category/${catId}/`;
   return base + (sortId !== 'az' ? `${sortId}/` : '') + (pageNum > 1 ? `${pageNum}/` : '');
@@ -619,17 +619,21 @@ function similarApps(app) {
     .map((x) => x.other);
 }
 
+/* Schema.org application types for the Orion-style category ids. */
 const LD_CATEGORY = {
-  games: 'GameApplication',
+  utility: 'UtilitiesApplication',
   media: 'MultimediaApplication',
-  social: 'SocialNetworkingApplication',
-  tools: 'UtilitiesApplication',
-  security: 'SecurityApplication',
-  internet: 'CommunicationApplication',
-  education: 'EducationalApplication',
   productivity: 'BusinessApplication',
-  maps: 'TravelApplication',
+  music: 'MultimediaApplication',
+  customization: 'LifestyleApplication',
+  privacy: 'SecurityApplication',
+  social: 'SocialNetworkingApplication',
+  development: 'DeveloperApplication',
   reading: 'ReferenceApplication',
+  games: 'GameApplication',
+  health: 'HealthApplication',
+  education: 'EducationalApplication',
+  browsers: 'WebApplication',
 };
 
 function appPage(app) {

@@ -29,9 +29,10 @@
   never an implied live number.
 - **Why it's here** — an optional one-line editorial note (`why`) explaining the
   pick. House apps and TailRemote have one at launch.
-- **Category** — one of the ten fixed ids in `data/categories.json` (games,
-  media, social, tools, security, internet, education, productivity, maps,
-  reading).
+- **Category** — one of the thirteen fixed ids in `data/categories.json`
+  (utility, media, productivity, music, customization, privacy, social,
+  development, reading, games, health, education, browsers) — mirrors Orion
+  Store's taxonomy. `games` is for emulators and gaming tools, not literal games.
 - **Listing bar** — the criteria an app must pass before it is listed: public
   open-source repo with a real licence file; a real, installable release; an
   editor would install it; no illegal or third-party-ToS-breaking purpose.
