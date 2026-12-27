@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T15:13:39.865Z",
+  "fetchedAt": "2026-12-27T20:45:25.259Z",
   "apps": {
     "aegis": {
       "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
@@ -466,12 +466,12 @@
       "resolvedAt": "2026-12-27T15:11:59.597Z"
     },
     "tasks-org": {
-      "url": "https://github.com/tasks/tasks/releases/download/15.15/tasks-fdroid-15.15.apk",
+      "url": "https://github.com/tasks/tasks/releases/download/15.16/tasks-fdroid-15.16.apk",
       "source": "github",
-      "release": "15.15",
-      "asset": "tasks-fdroid-15.15.apk",
-      "size": 26075590,
-      "resolvedAt": "2026-12-27T15:11:59.997Z"
+      "release": "15.16",
+      "asset": "tasks-fdroid-15.16.apk",
+      "size": 26311868,
+      "resolvedAt": "2026-12-27T20:45:23.643Z"
     },
     "termux": {
       "url": "https://f-droid.org/repo/com.termux_1002.apk",
@@ -482,12 +482,12 @@
       "resolvedAt": "2026-12-27T15:13:36.484Z"
     },
     "trackercontrol": {
-      "url": "https://github.com/TrackerControl/tracker-control-android/releases/download/2026110101/TrackerControl-githubRelease-latest.apk",
+      "url": "https://github.com/TrackerControl/tracker-control-android/releases/download/2026122601/TrackerControl-githubRelease-latest.apk",
       "source": "github",
-      "release": "2026110101",
+      "release": "2026122601",
       "asset": "TrackerControl-githubRelease-latest.apk",
-      "size": 15588465,
-      "resolvedAt": "2026-12-27T15:12:00.741Z"
+      "size": 13561202,
+      "resolvedAt": "2026-12-27T20:45:24.124Z"
     },
     "trail-sense": {
       "url": "https://github.com/kylecorry31/Trail-Sense/releases/download/8.3.1/Trail-Sense-8.3.1-release.apk",
