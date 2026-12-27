@@ -380,12 +380,13 @@ function syncedLine() {
 /* ---------------- home ---------------- */
 
 function homePage() {
-  const house = apps.filter((a) => a.house).sort(CMP.az);
+  const recommended = apps.filter((a) => a.house || a.pick).sort(CMP.az);
+  const recommendedIds = new Set(recommended.map((a) => a.id));
   const linux = apps.filter((a) => platformOf(a) === 'linux').sort(CMP.az);
   const recentlyUpdated = [...apps].sort(CMP.updated).slice(0, 8);
   const addedDates = new Set(apps.map((a) => a.added).filter(Boolean));
   const recentlyAdded = addedDates.size > 1 ? [...apps].sort(CMP.new).slice(0, 8) : [];
-  const mosaicApps = [...house, ...sortedApps.filter((a) => !a.house)]
+  const mosaicApps = [...recommended, ...sortedApps.filter((a) => !recommendedIds.has(a.id))]
     .filter((a) => fs.existsSync(path.join(ROOT, 'public', 'img', 'apps', a.id, 'icon.webp')))
     .slice(0, 12);
   const shelves = categories
@@ -412,7 +413,7 @@ function homePage() {
   </div>
 </section>
 ${categoryChips(undefined, false)}
-${cardStrip('Made by us', house, null, 'Apps we build ourselves — same listing bar as everything else')}
+${cardStrip('Recommended by us', recommended, null, 'Apps we build, and apps we actually use every day')}
 ${cardStrip('Linux & desktop', linux, null, 'Picks that run on the desktop side of the pantry')}
 ${cardStrip('Recently updated', recentlyUpdated, catalogUrl(null, 'updated'), 'Latest releases and commits across the pantry')}
 ${recentlyAdded.length ? cardStrip('Recently added', recentlyAdded, catalogUrl(null, 'new'), 'Newest listings on the site') : ''}
@@ -731,12 +732,13 @@ function aboutPage() {
 <h2>The whole idea</h2>
 <p>Every listing is a small JSON file in ${registryReady ? `<a href="${esc(registryUrl)}" rel="noopener">a public GitHub repository</a>` : 'a public GitHub repository'}. Each one gives an icon, a plain description, the licence, a category and a link to the developer’s release page. The site is generated from those files, so it is fast and static, and it works with JavaScript switched off.</p>
 <p>Downloads are <strong>not</strong> hosted here. “Get the app” opens the developer’s own release page; the file comes from them, not from us. Icons and screenshots are copied from each project’s own repository, resized, and stored here so the pages don’t pull images from other servers.</p>
+<p>The <strong>Recommended by us</strong> shelf is the owner’s own shortlist: the apps we build and the apps we actually use day to day. The badge on each listing still says who made it.</p>
 <h2>What gets listed</h2>
 <ul>
   <li>A public open-source repository with a real licence.</li>
   <li>A real, installable release (an APK for Android; a binary, package or clear build instructions for Linux).</li>
   <li>An editor would install it themselves. No dark patterns, no illegal or third-party-ToS-breaking purpose.</li>
-  <li>Apps marked <strong>Made by us</strong> follow the same bar. Everything else is marked <strong>Added by us — not the developer, not affiliated</strong>.</li>
+  <li>Apps marked <strong>Made by us</strong> follow the same bar. Everything else is marked <strong>Added by us — not the developer, not affiliated</strong>. A personal pick sits on the <strong>Recommended by us</strong> shelf; that is our opinion, not a claim that the developer endorses this site.</li>
 </ul>
 <h2>What this place doesn’t do</h2>
 <ul>

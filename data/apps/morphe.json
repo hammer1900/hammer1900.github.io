@@ -1,0 +1,27 @@
+{
+  "id": "morphe",
+  "name": "Morphe",
+  "tagline": "Patch YouTube, YouTube Music and Reddit — no ads, no root",
+  "description": "Morphe is an Android app that patches YouTube, YouTube Music and Reddit, stripping ads and giving you back control over the experience. It modifies the apps on your own device at the bytecode level, so none of your data leaves the phone.\n\nIt handles multiple patch sources, batch patching and signing keys, and works without root. The patched apps are built on your device from the original APK.",
+  "repo": "https://github.com/MorpheApp/morphe-manager",
+  "category": "tools",
+  "license": "GPL-3.0",
+  "website": "https://morphe.software",
+  "tags": [
+    "youtube",
+    "patcher",
+    "ads",
+    "morphe",
+    "video"
+  ],
+  "icon": "https://raw.githubusercontent.com/MorpheApp/morphe-branding/main/assets/morphe-logo/morphe_logo_with_frame.svg",
+  "screenshots": [
+    "https://raw.githubusercontent.com/MorpheApp/morphe-manager/main/docs/images/common/feature-tour.jpg",
+    "https://raw.githubusercontent.com/MorpheApp/morphe-manager/main/docs/images/common/choose-app.jpg",
+    "https://raw.githubusercontent.com/MorpheApp/morphe-manager/main/docs/images/common/patching-complete.jpg",
+    "https://raw.githubusercontent.com/MorpheApp/morphe-manager/main/docs/images/installers/01-select-installer.jpg"
+  ],
+  "added": "2026-12-27",
+  "checked": "2026-12-27",
+  "pick": true
+}

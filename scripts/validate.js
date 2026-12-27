@@ -43,7 +43,7 @@ const ANTI_FEATURES = ['ads', 'tracking', 'nonfree-network', 'nonfree-assets'];
 const KNOWN_FIELDS = [
   'id', 'name', 'tagline', 'description', 'repo', 'category', 'license',
   'icon', 'screenshots', 'website', 'download', 'fdroid', 'packageId', 'added', 'tags', 'antiFeatures',
-  'status', 'platform', 'house', 'checked', 'why',
+  'status', 'platform', 'house', 'checked', 'why', 'pick',
 ];
 
 // Warnings that mean "nobody could confirm this listing is fine": in --strict
@@ -149,6 +149,9 @@ function checkManifest(fileName, app) {
   }
   if (app.why !== undefined && (!isString(app.why) || app.why.length > 240)) {
     err('why must be a single line, max 240 characters');
+  }
+  if (app.pick !== undefined && typeof app.pick !== 'boolean') {
+    err('pick must be true or false');
   }
   return errors;
 }

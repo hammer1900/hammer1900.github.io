@@ -43,8 +43,9 @@ Dark only for v1. No theme toggle, bottom nav, PWA install, emoji or gradients.
   badge when applicable, "Made by us" badge for house apps, Archived badge when
   archived. Whole card links; hover lifts 2px and brightens the border.
 - **Home**: eyebrow, H1 "Good open-source apps. No store needed.", lede, search
-  pill, three honest facts, 12-icon mosaic → category chips → "Made by us" →
-  "Linux & desktop" → "Recently updated" → (Recently added when dates differ) →
+  pill, three honest facts, 12-icon mosaic → category chips → "Recommended by
+  us" (house apps + personal picks) → "Linux & desktop" → "Recently updated" →
+  (Recently added when dates differ) →
   one shelf per category (categories need ≥3 apps) → "Browse all" → search
   results/empty state → checked line.
 - **Catalog / category**: heading (category mark when category), search on All

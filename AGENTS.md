@@ -33,9 +33,10 @@
 
 - Every listing follows the **listing bar** in `GLOSSARY.md`: public repo, real
   licence, installable release, no illegal/ToS-breaking purpose.
-- `house: true` only for apps we build; the "Made by us" label and its shelf
-  are set by the generator. Everything else shows the "Added by us — not the
-  developer, not affiliated" line.
+- `house: true` only for apps we build; `pick: true` for the owner's personal
+  recommendations. The home shelf "Recommended by us" lists `house || pick`
+  apps; house entries keep their "Made by us" label, everything else keeps the
+  "Added by us — not the developer, not affiliated" line.
 - Downloads always link the developer's release page (`forge.releases`), never a
   hosted copy. Never mirror or re-sign binaries. Never add download/star counts,
   ratings, rankings, "Editor's Choice" or sponsored slots.

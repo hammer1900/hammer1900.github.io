@@ -6,7 +6,8 @@
   links only, 64 listings (chatsweep, done-launcher, unhook; TailRemote on
   Linux; 60 upstream-curated Android apps). Local icons/screenshots under
   `public/img/apps/` (retry pass needed for any remaining missing assets).
-- Built 108 pages; manifest validator green.
+- Built 116 pages / 72 listings after adding the owner's picks (FlClash, Bitwarden, Morphe, AnkiDroid, F-Droid, LocalSend, PixelBoard, Hail, OpenCode Mobile, Hermes Mobile, Tailscale) and turning the house shelf into **Recommended by us** (house + picks).
+- Excluded after checking: ClevCalc (closed source), AnyAPK (no licence file).
 
 ## Next
 
@@ -19,3 +20,4 @@
 - More Linux picks via owner recommendations (manifest `platform: "linux"`).
 - More Android apps as they pass the listing bar.
 - Optional editorial roundups; claimed listings only if developers ask.
+- Verify which Hermes app the owner meant (listed Hermes Mobile by Hy4ri); swap if different.

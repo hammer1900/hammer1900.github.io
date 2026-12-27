@@ -162,6 +162,10 @@
       "minLength": 1,
       "maxLength": 240,
       "description": "One-line editorial reason the app is listed."
+    },
+    "pick": {
+      "type": "boolean",
+      "description": "True for editor-recommended apps shown in the \"Recommended by us\" shelf."
     }
   }
 }

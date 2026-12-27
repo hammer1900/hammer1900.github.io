@@ -6,17 +6,21 @@
 - **Listing** — one app's entry, stored as `data/apps/<id>.json` and rendered as
   one page at `/app/<id>/`.
 - **House / Made by us** — a listing for an app built by the people who run the
-  pantry (`"house": true`). It carries a "Made by us" badge, follows the same
-  listing bar, and is shown in its own "Made by us" shelf. It is never placed in
-  "Our picks" or editorial roundups.
+  pantry (`"house": true`). It carries a "Made by us" badge and follows the same
+  listing bar. House apps appear in the "Recommended by us" shelf alongside the
+  owner's personal picks.
+- **Recommended by us / Pick** — the home shelf listing house apps and apps the
+  owner personally uses and recommends (`"pick": true`). It is an editorial
+  opinion, not developer endorsement; a picked third-party listing still carries
+  the "Added by us — not the developer, not affiliated" line on its page.
 - **Unclaimed / Added by us** — any other listing. Picked and written up by the
   pantry; clearly marked "Added by us — not the developer, not affiliated" and
   never presented as an official or claimed page.
 - **Platform** — `android` (default) or `linux`. Android pages say "Android app
   (APK)" where useful; Linux pages describe desktop packages/binaries. Both use
   the same page layout.
-- **Shelf** — a horizontal row of app cards on the home page (e.g. "Made by us",
-  "Linux & desktop", "Recently updated", category shelves).
+- **Shelf** — a horizontal row of app cards on the home page (e.g. "Recommended
+  by us", "Linux & desktop", "Recently updated", category shelves).
 - **Release page** — the developer's own release/releases page (or the
   project's download page when it has no releases). The "Get the app" button
   always points here; Foss Pantry never hosts, mirrors or re-signs app files.
