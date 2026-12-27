@@ -279,9 +279,11 @@ kbd {
   min-height: 44px;
 }
 .logo:hover { color: var(--text); }
-.logo-mark { width: 30px; height: 30px; flex: none; }
-.logo-mark rect { fill: var(--accent); }
-.logo-mark path { fill: none; stroke: var(--on-accent); stroke-width: 5.5; stroke-linejoin: round; }
+.logo-mark { width: 34px; height: 34px; flex: none; }
+.logo-mark .mark-bg { fill: var(--surface); }
+.logo-mark .mark-tile { fill: var(--text); }
+.logo-mark .mark-open { fill: var(--accent); }
+.logo-mark .mark-shelf { fill: none; stroke: var(--text); stroke-width: 3.2; stroke-linecap: round; }
 
 .top-nav { display: flex; align-items: center; gap: 2px; }
 
@@ -1652,9 +1654,6 @@ details.extras[open] summary .ic { transform: rotate(180deg); }
 }
 
 /* ---------- Foss Pantry overrides ---------- */
-
-.logo-mark rect { fill: var(--accent); }
-.logo-mark path { fill: none; stroke: var(--on-accent); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
 
 .mobile-search { display: none; }
 .mobile-search .ic { width: 20px; height: 20px; }

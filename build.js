@@ -240,8 +240,8 @@ function issueUrl(title, body) {
 
 const SPRITE = sprite();
 
-/* A pantry shelf with two jars: our own mark. */
-const LOGO_MARK = '<svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16"/><path d="M14 44h36M22 44V27.5a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3V44M38 44V32.5a3 3 0 0 1 3-3h4.5a3 3 0 0 1 3 3V44"/></svg>';
+/* Our mark: a shelf of app tiles, one lifted out in green. */
+const LOGO_MARK = '<svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect class="mark-bg" width="64" height="64" rx="15"/><rect class="mark-tile" x="8" y="15.5" width="14.5" height="14.5" rx="3.8"/><rect class="mark-tile" x="8" y="34" width="14.5" height="14.5" rx="3.8"/><rect class="mark-tile" x="24.75" y="34" width="14.5" height="14.5" rx="3.8"/><rect class="mark-tile" x="41.5" y="34" width="14.5" height="14.5" rx="3.8"/><rect class="mark-open" x="41.5" y="11" width="14.5" height="14.5" rx="3.8" transform="rotate(12 48.75 18.25)"/><path class="mark-shelf" d="M9.5 52.5h45"/></svg>';
 
 const NAV_ITEMS = [
   { href: '/apps/', label: 'All apps', key: 'apps' },

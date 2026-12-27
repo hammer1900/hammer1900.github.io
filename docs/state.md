@@ -21,7 +21,7 @@
 
 ## Logo
 
-- Current mark (green squircle with a shelf and two jars, mint-green accent) and `public/favicon.svg` were created in the initial project build (commit `e124d21`); described in `DESIGN.md` and ADR 0001 as "our own mark". No separate designer/decision record. `public/img/logo-512.png` and the OG image were generated from that same mark during the discovery pass. Owner is discussing whether to keep or replace it.
+- Locked 2026-12-27 (ADR 0002): dark rounded tile with a shelf of five app tiles, one lifted and rotated in mint green. Chosen from AI concept Sheet 1, top-left, redrawn as flat SVG in exact tokens; single-line "Foss Pantry" in Bricolage. Replaces the initial shelf-with-two-jars mark from `e124d21`. Files: `LOGO_MARK` in `build.js`, `public/favicon.svg`, `public/img/logo-512.png`, `public/img/og-default.jpg`.
 
 ## Later (only if used)
 

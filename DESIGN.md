@@ -36,7 +36,8 @@ Dark only for v1. No theme toggle, bottom nav, PWA install, emoji or gradients.
 
 ## Components
 
-- **Header** (sticky, blurred): own mark (green squircle + shelf with two jars)
+- **Header** (sticky, blurred): own mark (dark rounded tile with a shelf of app
+  tiles, one lifted in mint green; see ADR 0002)
   + "Foss Pantry" wordmark; header search pill (hidden under 900px); links All
   apps / Help / About; mobile search icon links to `/apps/?focus=search`.
 - **App card**: 56px icon, name, 2-line tagline, meta row: category chip, Linux
