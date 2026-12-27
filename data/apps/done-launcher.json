@@ -1,0 +1,20 @@
+{
+  "id": "done-launcher",
+  "name": "Done",
+  "tagline": "Unlock. Do the thing. Done — a quiet, text-first home screen",
+  "description": "Done is a quiet, text-first Android home screen built to get you off the phone, not keep you on it. Home shows only the clock, the weather, today's screen time, and up to five apps as plain words.\n\nEverything else lives behind a little friction in the drawer: swipe up, type a few letters, and open what you meant to open. Create your own categories, hide apps you keep but don't want to see, and double-tap to lock when you're done.\n\nNo ads, no accounts, no paywall, no analytics. Free and open source.",
+  "repo": "https://github.com/hammer1900/done-launcher",
+  "category": "productivity",
+  "license": "GPL-3.0",
+  "tags": [
+    "launcher",
+    "home screen",
+    "focus",
+    "minimal",
+    "privacy"
+  ],
+  "added": "2026-12-27",
+  "checked": "2026-12-27",
+  "house": true,
+  "why": "Built by us: a home screen that helps you put the phone down."
+}

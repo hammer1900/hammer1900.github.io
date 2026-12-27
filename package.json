@@ -1,0 +1,13 @@
+{
+  "name": "foss-pantry",
+  "private": true,
+  "description": "Foss Pantry: a hand-picked shelf of open-source Android and Linux apps.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.js",
+    "validate": "node scripts/validate.js",
+    "serve": "node scripts/serve.js",
+    "check": "node scripts/validate.js && node build.js"
+  }
+}

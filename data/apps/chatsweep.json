@@ -1,0 +1,20 @@
+{
+  "id": "chatsweep",
+  "name": "ChatSweep",
+  "tagline": "See where your WhatsApp media storage went, then clear it file by file",
+  "description": "ChatSweep is a storage cleaner for WhatsApp media on Android. It shows where the space went — photos, videos, voice notes, documents — then lets you clear it one file at a time, without guessing.\n\nIt gives you an X-ray of your media, a deck to swipe through files, and a quarantine for anything you remove, so nothing is thrown away by accident. It works on your own device, needs no account, and has no ads or tracking.",
+  "repo": "https://github.com/hammer1900/chatsweep",
+  "category": "tools",
+  "license": "GPL-3.0",
+  "tags": [
+    "whatsapp",
+    "storage",
+    "cleaner",
+    "media",
+    "privacy"
+  ],
+  "added": "2026-12-27",
+  "checked": "2026-12-27",
+  "house": true,
+  "why": "Built by us: a storage cleaner for WhatsApp media that clears one file at a time instead of guessing."
+}

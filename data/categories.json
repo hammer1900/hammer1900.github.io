@@ -1,0 +1,72 @@
+[
+  {
+    "id": "games",
+    "name": "Games",
+    "icon": "gamepad",
+    "blurb": "Play something fun",
+    "hue": 217
+  },
+  {
+    "id": "media",
+    "name": "Music & Video",
+    "icon": "play",
+    "blurb": "Watch and listen",
+    "hue": 340
+  },
+  {
+    "id": "social",
+    "name": "Chat & Social",
+    "icon": "chat",
+    "blurb": "Talk with people",
+    "hue": 190
+  },
+  {
+    "id": "tools",
+    "name": "Tools",
+    "icon": "wrench",
+    "blurb": "Handy helpers",
+    "hue": 28
+  },
+  {
+    "id": "security",
+    "name": "Privacy & Security",
+    "icon": "shield",
+    "blurb": "Stay safe",
+    "hue": 150
+  },
+  {
+    "id": "internet",
+    "name": "Internet",
+    "icon": "globe",
+    "blurb": "Browse and mail",
+    "hue": 200
+  },
+  {
+    "id": "education",
+    "name": "Learning",
+    "icon": "book-open",
+    "blurb": "Get smarter",
+    "hue": 48
+  },
+  {
+    "id": "productivity",
+    "name": "Productivity",
+    "icon": "check-square",
+    "blurb": "Get things done",
+    "hue": 95
+  },
+  {
+    "id": "maps",
+    "name": "Maps & Travel",
+    "icon": "map-pin",
+    "blurb": "Find your way",
+    "hue": 170
+  },
+  {
+    "id": "reading",
+    "name": "Books & Reading",
+    "icon": "book",
+    "blurb": "Read anything",
+    "hue": 8
+  }
+]
