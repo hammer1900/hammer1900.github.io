@@ -1,0 +1,19 @@
+{
+  "id": "shizuku-next",
+  "name": "Shizuku-Next",
+  "tagline": "Let apps use system APIs through ADB or root",
+  "description": "Shizuku-Next is an enhanced fork of Shizuku that lets apps use Android system APIs directly through ADB or root. It keeps Shizuku's package name and API, so apps built for Shizuku keep working.\n\nThe fork focuses on easier setup, improved reliability, a refreshed interface and extra start methods. It uses a different signing key from official Shizuku, so uninstall the official app or other forks before installing this one.",
+  "repo": "https://github.com/rushiranpise/Shizuku-Next",
+  "category": "utility",
+  "license": "Apache-2.0",
+  "tags": [
+    "shizuku",
+    "adb",
+    "root",
+    "developer",
+    "privileged",
+    "system api"
+  ],
+  "added": "2026-12-27",
+  "checked": "2026-12-27"
+}

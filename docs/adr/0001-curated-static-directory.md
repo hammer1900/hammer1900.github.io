@@ -20,9 +20,10 @@ written from scratch, and not another store client.
   domain cost, root-absolute paths work).
 - **Two platforms in one data model:** `platform` is `android` (default) or
   `linux`; everything else (category, licence, repo, checked date) is shared.
-- **Links only:** "Get the app" opens the developer's release page. Never host,
-  mirror or re-sign app files; never display checksums or version numbers that
-  go stale — `checked` dates are shown instead.
+- **Links only:** "Get the app" opens the developer's release page, or a direct
+  APK link on the developer's GitHub release / F-Droid repo when available (see
+  ADR 0004). Never host, mirror or re-sign app files; never display checksums or
+  version numbers that go stale — `checked` dates are shown instead.
 - **Honest UI:** no star ratings, install counts, charts, reviews, Editor's
   Choice or sponsorship. Substitutes: licence, category, platform, checked date,
   "Made by us" shelf, "Recently updated" shelf, tag-based "More in category".
@@ -38,8 +39,9 @@ written from scratch, and not another store client.
 
 ## Consequences
 
-- No live updating: metadata is checked by hand and stamped with a date; no
-  scheduled sync to maintain or fail.
+- No live updating for release metadata: `live.json` is checked by hand and
+  stamped with a date. The one scheduled job is `refresh-downloads.yml`, which
+  keeps direct APK links current (ADR 0004).
 - Scaling to hundreds of apps is a matter of adding checked manifests (the fork
   keeps 24-per-page static pagination and pre-rendered sort routes).
 - Claimed listings, submission portal, roundups/guides and Linux growth are

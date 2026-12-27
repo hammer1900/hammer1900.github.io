@@ -1,0 +1,541 @@
+{
+  "fetchedAt": "2026-12-27T15:13:39.865Z",
+  "apps": {
+    "aegis": {
+      "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
+      "source": "github",
+      "release": "v3.4.3",
+      "asset": "aegis-v3.4.3.apk",
+      "size": 6881897,
+      "resolvedAt": "2026-12-27T15:11:30.299Z"
+    },
+    "airguard": {
+      "url": "https://github.com/seemoo-lab/AirGuard/releases/download/3.1.4/AirGuard.3.1.4.Github.apk",
+      "source": "github",
+      "release": "3.1.4",
+      "asset": "AirGuard.3.1.4.Github.apk",
+      "size": 9204640,
+      "resolvedAt": "2026-12-27T15:11:30.664Z"
+    },
+    "ankidroid": {
+      "url": "https://github.com/ankidroid/Anki-Android/releases/download/v2.25.3/AnkiDroid-2.25.3-full-universal.apk",
+      "source": "github",
+      "release": "v2.25.3",
+      "asset": "AnkiDroid-2.25.3-full-universal.apk",
+      "size": 111759228,
+      "resolvedAt": "2026-12-27T15:11:31.048Z"
+    },
+    "app-manager": {
+      "url": "https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apk",
+      "source": "github",
+      "release": "v4.1.1",
+      "asset": "AppManager_v4.1.1.apk",
+      "size": 28270163,
+      "resolvedAt": "2026-12-27T15:11:31.432Z"
+    },
+    "bitwarden": {
+      "url": "https://github.com/bitwarden/android/releases/download/v2026.12.0-bwpm/com.x8bit.bitwarden-fdroid.apk",
+      "source": "github",
+      "release": "v2026.12.0-bwpm",
+      "asset": "com.x8bit.bitwarden-fdroid.apk",
+      "size": 100464191,
+      "resolvedAt": "2026-12-27T15:11:31.846Z"
+    },
+    "boinc": {
+      "url": "https://f-droid.org/repo/edu.berkeley.boinc_80209.apk",
+      "source": "fdroid",
+      "package": "edu.berkeley.boinc",
+      "versionCode": 80209,
+      "versionName": "8.2.9",
+      "resolvedAt": "2026-12-27T15:11:33.455Z"
+    },
+    "book-s-story": {
+      "url": "https://github.com/Acclorite/book-story/releases/download/v1.8.0/book-story.apk",
+      "source": "github",
+      "release": "v1.8.0",
+      "asset": "book-story.apk",
+      "size": 27921420,
+      "resolvedAt": "2026-12-27T15:11:33.828Z"
+    },
+    "breezy-weather": {
+      "url": "https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.3/breezy-weather-arm64-v8a-v6.2.3_standard.apk",
+      "source": "github",
+      "release": "v6.2.3",
+      "asset": "breezy-weather-arm64-v8a-v6.2.3_standard.apk",
+      "size": 15850727,
+      "resolvedAt": "2026-12-27T15:11:34.221Z"
+    },
+    "c-geo": {
+      "url": "https://github.com/cgeo/cgeo/releases/download/market_20261224/cgeo-release_20261224.apk",
+      "source": "github",
+      "release": "market_20261224",
+      "asset": "cgeo-release_20261224.apk",
+      "size": 51759524,
+      "resolvedAt": "2026-12-27T15:11:34.600Z"
+    },
+    "chatsweep": {
+      "url": "https://github.com/hammer1900/chatsweep/releases/download/chatsweep-v0.9.8/chatsweep-v0.9.8-release.apk",
+      "source": "github",
+      "release": "chatsweep-v0.9.8",
+      "asset": "chatsweep-v0.9.8-release.apk",
+      "size": 6562324,
+      "resolvedAt": "2026-12-27T15:11:34.945Z"
+    },
+    "coffee": {
+      "url": "https://github.com/mueller-ma/Coffee/releases/download/2.27/coffee.apk",
+      "source": "github",
+      "release": "2.27",
+      "asset": "coffee.apk",
+      "size": 2798011,
+      "resolvedAt": "2026-12-27T15:11:35.314Z"
+    },
+    "compass-kr0oked": {
+      "url": "https://github.com/Kr0oked/Compass/releases/download/v2.3.1/app-release.apk",
+      "source": "github",
+      "release": "v2.3.1",
+      "asset": "app-release.apk",
+      "size": 2987676,
+      "resolvedAt": "2026-12-27T15:11:35.671Z"
+    },
+    "deltachat-android": {
+      "url": "https://github.com/deltachat/deltachat-android/releases/download/v2.73.0/deltachat-gplay-release-2.73.0.apk",
+      "source": "github",
+      "release": "v2.73.0",
+      "asset": "deltachat-gplay-release-2.73.0.apk",
+      "size": 70582524,
+      "resolvedAt": "2026-12-27T15:11:36.036Z"
+    },
+    "done-launcher": {
+      "url": "https://github.com/hammer1900/done-launcher/releases/download/v1.1.0/app-release.apk",
+      "source": "github",
+      "release": "v1.1.0",
+      "asset": "app-release.apk",
+      "size": 25586081,
+      "resolvedAt": "2026-12-27T15:11:36.374Z"
+    },
+    "duckduckgo": {
+      "url": "https://github.com/duckduckgo/Android/releases/download/5.308.0/duckduckgo-5.308.0-play-release.apk",
+      "source": "github",
+      "release": "5.308.0",
+      "asset": "duckduckgo-5.308.0-play-release.apk",
+      "size": 81247929,
+      "resolvedAt": "2026-12-27T15:11:36.755Z"
+    },
+    "element": {
+      "url": "https://github.com/element-hq/element-android/releases/download/v1.6.68/vector-gplay-arm64-v8a-release-signed.apk",
+      "source": "github",
+      "release": "v1.6.68",
+      "asset": "vector-gplay-arm64-v8a-release-signed.apk",
+      "size": 72418659,
+      "resolvedAt": "2026-12-27T15:11:37.127Z"
+    },
+    "etar-calendar": {
+      "url": "https://f-droid.org/repo/ws.xsoh.etar_59.apk",
+      "source": "fdroid",
+      "package": "ws.xsoh.etar",
+      "versionCode": 59,
+      "versionName": "1.0.59",
+      "resolvedAt": "2026-12-27T15:11:38.702Z"
+    },
+    "f-droid": {
+      "url": "https://github.com/f-droid/fdroidclient/releases/download/1.18.0/org.fdroid.fdroid_1018050.apk",
+      "source": "github",
+      "release": "1.18.0",
+      "asset": "org.fdroid.fdroid_1018050.apk",
+      "size": 12688611,
+      "resolvedAt": "2026-12-27T15:11:39.066Z"
+    },
+    "fairemail": {
+      "url": "https://github.com/M66B/FairEmail/releases/download/1.2345/FairEmail-v1.2345a-github-release.apk",
+      "source": "github",
+      "release": "1.2345",
+      "asset": "FairEmail-v1.2345a-github-release.apk",
+      "size": 28406954,
+      "resolvedAt": "2026-12-27T15:11:39.438Z"
+    },
+    "flclash": {
+      "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-arm64.apk",
+      "source": "github",
+      "release": "v0.9.7",
+      "asset": "FlClash-0.9.7-android-arm64.apk",
+      "size": 49893320,
+      "resolvedAt": "2026-12-27T15:11:40.733Z"
+    },
+    "floccus": {
+      "url": "https://github.com/floccusaddon/floccus/releases/download/v5.15.0/floccus-build-v5.15.0.apk",
+      "source": "github",
+      "release": "v5.15.0",
+      "asset": "floccus-build-v5.15.0.apk",
+      "size": 12784581,
+      "resolvedAt": "2026-12-27T15:11:41.101Z"
+    },
+    "florisboard": {
+      "url": "https://github.com/florisboard/florisboard/releases/download/v0.5.2/florisboard-0.5.2-preview.apk",
+      "source": "github",
+      "release": "v0.5.2",
+      "asset": "florisboard-0.5.2-preview.apk",
+      "size": 14753694,
+      "resolvedAt": "2026-12-27T15:11:41.449Z"
+    },
+    "fossify-messages": {
+      "url": "https://github.com/FossifyOrg/Messages/releases/download/1.10.3/messages-27-foss-release.apk",
+      "source": "github",
+      "release": "1.10.3",
+      "asset": "messages-27-foss-release.apk",
+      "size": 6791323,
+      "resolvedAt": "2026-12-27T15:11:41.835Z"
+    },
+    "hail": {
+      "url": "https://github.com/aistra0528/Hail/releases/download/v1.11.0/Hail-v1.11.0.apk",
+      "source": "github",
+      "release": "v1.11.0",
+      "asset": "Hail-v1.11.0.apk",
+      "size": 5760575,
+      "resolvedAt": "2026-12-27T15:11:42.194Z"
+    },
+    "image-toolbox": {
+      "url": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-foss-universal.apk",
+      "source": "github",
+      "release": "4.3.1",
+      "asset": "image-toolbox-4.3.1-foss-universal.apk",
+      "size": 242589035,
+      "resolvedAt": "2026-12-27T15:11:42.584Z"
+    },
+    "jellyfin-android": {
+      "url": "https://github.com/jellyfin/jellyfin-android/releases/download/v2.7.3/jellyfin-android-v2.7.3-libre-release.apk",
+      "source": "github",
+      "release": "v2.7.3",
+      "asset": "jellyfin-android-v2.7.3-libre-release.apk",
+      "size": 8964986,
+      "resolvedAt": "2026-12-27T15:11:42.993Z"
+    },
+    "jitsi-meet": {
+      "url": "https://f-droid.org/repo/org.jitsi.meet_26050004.apk",
+      "source": "fdroid",
+      "package": "org.jitsi.meet",
+      "versionCode": 26050004,
+      "versionName": "26.5.0",
+      "resolvedAt": "2026-12-27T15:11:44.526Z"
+    },
+    "kitchenowl": {
+      "url": "https://github.com/TomBursch/kitchenowl/releases/download/v0.9.1/kitchenowl_Android.apk",
+      "source": "github",
+      "release": "v0.9.1",
+      "asset": "kitchenowl_Android.apk",
+      "size": 99543393,
+      "resolvedAt": "2026-12-27T15:11:44.911Z"
+    },
+    "kiwix": {
+      "url": "https://github.com/kiwix/kiwix-android/releases/download/4.1.0/app-universal-standalone.apk",
+      "source": "github",
+      "release": "4.1.0",
+      "asset": "app-universal-standalone.apk",
+      "size": 99033851,
+      "resolvedAt": "2026-12-27T15:11:45.278Z"
+    },
+    "koreader": {
+      "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm64-v2026.07.1.apk",
+      "source": "github",
+      "release": "v2026.07.1",
+      "asset": "koreader-android-arm64-v2026.07.1.apk",
+      "size": 30084751,
+      "resolvedAt": "2026-12-27T15:11:45.669Z"
+    },
+    "linux-command-library": {
+      "url": "https://github.com/SimonSchubert/LinuxCommandLibrary/releases/download/v4.9.3/LinuxCommandLibrary-4.9.3-android.apk",
+      "source": "github",
+      "release": "v4.9.3",
+      "asset": "LinuxCommandLibrary-4.9.3-android.apk",
+      "size": 16394120,
+      "resolvedAt": "2026-12-27T15:11:46.060Z"
+    },
+    "localsend": {
+      "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
+      "source": "github",
+      "release": "v1.19.1",
+      "asset": "LocalSend-1.19.1-android-arm64v8.apk",
+      "size": 46890169,
+      "resolvedAt": "2026-12-27T15:11:46.476Z"
+    },
+    "mastodon-android": {
+      "url": "https://github.com/mastodon/mastodon-android/releases/download/v2.13.7/mastodon-githubRelease.apk",
+      "source": "github",
+      "release": "v2.13.7",
+      "asset": "mastodon-githubRelease.apk",
+      "size": 4874552,
+      "resolvedAt": "2026-12-27T15:11:46.857Z"
+    },
+    "material-files": {
+      "url": "https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-universal.apk",
+      "source": "github",
+      "release": "v1.7.5",
+      "asset": "app-release-universal.apk",
+      "size": 13747821,
+      "resolvedAt": "2026-12-27T15:11:47.324Z"
+    },
+    "meshtastic-android": {
+      "url": "https://github.com/meshtastic/Meshtastic-Android/releases/download/v2.8.6/androidApp-foss-universal-release.apk",
+      "source": "github",
+      "release": "v2.8.6",
+      "asset": "androidApp-foss-universal-release.apk",
+      "size": 68088202,
+      "resolvedAt": "2026-12-27T15:11:47.764Z"
+    },
+    "morphe": {
+      "url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.13.0/morphe-manager-2.13.0.apk",
+      "source": "github",
+      "release": "v2.13.0",
+      "asset": "morphe-manager-2.13.0.apk",
+      "size": 48301546,
+      "resolvedAt": "2026-12-27T15:11:48.140Z"
+    },
+    "myne": {
+      "url": "https://github.com/Pool-Of-Tears/Myne/releases/download/v5.2.0/Myne-v5.2.0.apk",
+      "source": "github",
+      "release": "v5.2.0",
+      "asset": "Myne-v5.2.0.apk",
+      "size": 6448614,
+      "resolvedAt": "2026-12-27T15:11:48.514Z"
+    },
+    "netguard": {
+      "url": "https://github.com/M66B/NetGuard/releases/download/2.337/NetGuard-v2.337-release.apk",
+      "source": "github",
+      "release": "2.337",
+      "asset": "NetGuard-v2.337-release.apk",
+      "size": 3222200,
+      "resolvedAt": "2026-12-27T15:11:48.885Z"
+    },
+    "nextplayer": {
+      "url": "https://github.com/anilbeesetti/nextplayer/releases/download/v0.22.0/nextplayer-v0.22.0-universal.apk",
+      "source": "github",
+      "release": "v0.22.0",
+      "asset": "nextplayer-v0.22.0-universal.apk",
+      "size": 66832014,
+      "resolvedAt": "2026-12-27T15:11:49.269Z"
+    },
+    "notesnook": {
+      "url": "https://f-droid.org/repo/com.streetwriters.notesnook_15594.apk",
+      "source": "fdroid",
+      "package": "com.streetwriters.notesnook",
+      "versionCode": 15594,
+      "versionName": "3.4.12",
+      "resolvedAt": "2026-12-27T15:11:50.891Z"
+    },
+    "nova-video-player": {
+      "url": "https://github.com/nova-video-player/aos-AVP/releases/download/v6.6.16/org.courville.nova-2678156-6.6.16-20261218.2236-universal-release.apk",
+      "source": "github",
+      "release": "v6.6.16",
+      "asset": "org.courville.nova-2678156-6.6.16-20261218.2236-universal-release.apk",
+      "size": 94836179,
+      "resolvedAt": "2026-12-27T15:11:51.240Z"
+    },
+    "obtainium": {
+      "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-fdroid-release.apk",
+      "source": "github",
+      "release": "v1.7.6",
+      "asset": "app-arm64-v8a-fdroid-release.apk",
+      "size": 34351790,
+      "resolvedAt": "2026-12-27T15:11:51.631Z"
+    },
+    "opennutritracker": {
+      "url": "https://github.com/simonoppowa/OpenNutriTracker/releases/download/v2.7.0/app-release.apk",
+      "source": "github",
+      "release": "v2.7.0",
+      "asset": "app-release.apk",
+      "size": 108289584,
+      "resolvedAt": "2026-12-27T15:11:52.005Z"
+    },
+    "openreads": {
+      "url": "https://github.com/mateusz-bak/openreads/releases/download/v2.13.0/openreads-v2.13.0-arm64-v8a-release.apk",
+      "source": "github",
+      "release": "v2.13.0",
+      "asset": "openreads-v2.13.0-arm64-v8a-release.apk",
+      "size": 31101247,
+      "resolvedAt": "2026-12-27T15:11:52.390Z"
+    },
+    "owntracks": {
+      "url": "https://github.com/owntracks/android/releases/download/v2.6.0/owntracks-release-gms-420600069.apk",
+      "source": "github",
+      "release": "v2.6.0",
+      "asset": "owntracks-release-gms-420600069.apk",
+      "size": 14939142,
+      "resolvedAt": "2026-12-27T15:11:52.769Z"
+    },
+    "pcapdroid": {
+      "url": "https://github.com/emanuele-f/PCAPdroid/releases/download/v2.0.5/PCAPdroid_v2.0.5.apk",
+      "source": "github",
+      "release": "v2.0.5",
+      "asset": "PCAPdroid_v2.0.5.apk",
+      "size": 17641994,
+      "resolvedAt": "2026-12-27T15:11:53.124Z"
+    },
+    "pdf-tools": {
+      "url": "https://github.com/Karna14314/Pdf_Tools/releases/download/v1.3.229/pdftoolkit-opensource-v1.3.229.apk",
+      "source": "github",
+      "release": "v1.3.229",
+      "asset": "pdftoolkit-opensource-v1.3.229.apk",
+      "size": 45148386,
+      "resolvedAt": "2026-12-27T15:11:53.478Z"
+    },
+    "phyphox": {
+      "url": "https://f-droid.org/repo/de.rwth_aachen.phyphox_1030003.apk",
+      "source": "fdroid",
+      "package": "de.rwth_aachen.phyphox",
+      "versionCode": 1030003,
+      "versionName": "1.3.0",
+      "resolvedAt": "2026-12-27T15:11:54.327Z"
+    },
+    "pixelboard": {
+      "url": "https://github.com/Akshayykadam/PixelBoard/releases/download/1.4.2/PixelBoard-1.4.2.apk",
+      "source": "github",
+      "release": "1.4.2",
+      "asset": "PixelBoard-1.4.2.apk",
+      "size": 86803611,
+      "resolvedAt": "2026-12-27T15:11:54.703Z"
+    },
+    "readyou": {
+      "url": "https://github.com/ReadYouApp/ReadYou/releases/download/0.16.2/ReadYou-0.16.2-091c9207-signed.apk",
+      "source": "github",
+      "release": "0.16.2",
+      "asset": "ReadYou-0.16.2-091c9207-signed.apk",
+      "size": 11213788,
+      "resolvedAt": "2026-12-27T15:11:55.073Z"
+    },
+    "retro-music-player": {
+      "url": "https://github.com/RetroMusicPlayer/RetroMusicPlayer/releases/download/v7.0.3/app-fdroid-release.apk",
+      "source": "github",
+      "release": "v7.0.3",
+      "asset": "app-fdroid-release.apk",
+      "size": 8877695,
+      "resolvedAt": "2026-12-27T15:11:55.432Z"
+    },
+    "retroarch": {
+      "url": "https://f-droid.org/repo/com.retroarch_1597175267.apk",
+      "source": "fdroid",
+      "package": "com.retroarch",
+      "versionCode": 1597175267,
+      "versionName": "1.22.2",
+      "resolvedAt": "2026-12-27T15:11:56.232Z"
+    },
+    "rustdesk": {
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-universal-signed.apk",
+      "source": "github",
+      "release": "1.5.5",
+      "asset": "rustdesk-1.5.5-universal-signed.apk",
+      "size": 79135486,
+      "resolvedAt": "2026-12-27T15:11:56.628Z"
+    },
+    "shizuku-next": {
+      "url": "https://github.com/rushiranpise/Shizuku-Next/releases/download/v14.0.47-next/shizuku-next.apk",
+      "source": "github",
+      "release": "v14.0.47-next",
+      "asset": "shizuku-next.apk",
+      "size": 7770026,
+      "resolvedAt": "2026-12-27T15:11:56.991Z"
+    },
+    "simplex-chat": {
+      "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-aarch64.apk",
+      "source": "github",
+      "release": "v7.1.10",
+      "asset": "simplex-aarch64.apk",
+      "size": 93365929,
+      "resolvedAt": "2026-12-27T15:11:57.400Z"
+    },
+    "stratum-auth": {
+      "url": "https://github.com/stratumauth/app/releases/download/v1.7.0/com.stratumauth.app-arm64-v8a.fdroid.apk",
+      "source": "github",
+      "release": "v1.7.0",
+      "asset": "com.stratumauth.app-arm64-v8a.fdroid.apk",
+      "size": 38365719,
+      "resolvedAt": "2026-12-27T15:11:57.769Z"
+    },
+    "super-productivity": {
+      "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/app-play-release.apk",
+      "source": "github",
+      "release": "v20.4.0",
+      "asset": "app-play-release.apk",
+      "size": 19163929,
+      "resolvedAt": "2026-12-27T15:11:58.151Z"
+    },
+    "tailscale-android": {
+      "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.7-t6e0a772fa-gcadacfb78/tailscale-android-universal-1.106.7.apk",
+      "source": "github",
+      "release": "1.106.7-t6e0a772fa-gcadacfb78",
+      "asset": "tailscale-android-universal-1.106.7.apk",
+      "size": 107919953,
+      "resolvedAt": "2026-12-27T15:11:59.597Z"
+    },
+    "tasks-org": {
+      "url": "https://github.com/tasks/tasks/releases/download/15.15/tasks-fdroid-15.15.apk",
+      "source": "github",
+      "release": "15.15",
+      "asset": "tasks-fdroid-15.15.apk",
+      "size": 26075590,
+      "resolvedAt": "2026-12-27T15:11:59.997Z"
+    },
+    "termux": {
+      "url": "https://f-droid.org/repo/com.termux_1002.apk",
+      "source": "fdroid",
+      "package": "com.termux",
+      "versionCode": 1002,
+      "versionName": "0.118.3",
+      "resolvedAt": "2026-12-27T15:13:36.484Z"
+    },
+    "trackercontrol": {
+      "url": "https://github.com/TrackerControl/tracker-control-android/releases/download/2026110101/TrackerControl-githubRelease-latest.apk",
+      "source": "github",
+      "release": "2026110101",
+      "asset": "TrackerControl-githubRelease-latest.apk",
+      "size": 15588465,
+      "resolvedAt": "2026-12-27T15:12:00.741Z"
+    },
+    "trail-sense": {
+      "url": "https://github.com/kylecorry31/Trail-Sense/releases/download/8.3.1/Trail-Sense-8.3.1-release.apk",
+      "source": "github",
+      "release": "8.3.1",
+      "asset": "Trail-Sense-8.3.1-release.apk",
+      "size": 13410273,
+      "resolvedAt": "2026-12-27T15:12:01.095Z"
+    },
+    "transportr": {
+      "url": "https://f-droid.org/repo/de.grobox.liberario_131.apk",
+      "source": "fdroid",
+      "package": "de.grobox.liberario",
+      "versionCode": 131,
+      "versionName": "2.2.7",
+      "resolvedAt": "2026-12-27T15:12:02.533Z"
+    },
+    "unhook": {
+      "url": "https://github.com/hammer1900/unhook/releases/download/v0.4.1/unhook-v0.4.1-release.apk",
+      "source": "github",
+      "release": "v0.4.1",
+      "asset": "unhook-v0.4.1-release.apk",
+      "size": 8719089,
+      "resolvedAt": "2026-12-27T15:12:02.918Z"
+    },
+    "wg-tunnel": {
+      "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-fdroid-v5.14.0-arm64.apk",
+      "source": "github",
+      "release": "5.14.0",
+      "asset": "wgtunnel-fdroid-v5.14.0-arm64.apk",
+      "size": 19855474,
+      "resolvedAt": "2026-12-27T15:12:03.303Z"
+    },
+    "wikipedia": {
+      "url": "https://github.com/wikimedia/apps-android-wikipedia/releases/download/latest/app-alpha-universal-release.apk",
+      "source": "github",
+      "release": "latest",
+      "asset": "app-alpha-universal-release.apk",
+      "size": 109700042,
+      "resolvedAt": "2026-12-27T15:12:03.696Z"
+    },
+    "wikireader": {
+      "url": "https://github.com/nsh07/WikiReader/releases/download/v2.5.5/wikireader-v2.5.5-release.apk",
+      "source": "github",
+      "release": "v2.5.5",
+      "asset": "wikireader-v2.5.5-release.apk",
+      "size": 3358032,
+      "resolvedAt": "2026-12-27T15:12:04.067Z"
+    }
+  }
+}

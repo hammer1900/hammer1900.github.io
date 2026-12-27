@@ -4,8 +4,11 @@ A small, hand-picked shelf of open-source apps for Android and the Linux desktop
 Static site, generated from JSON files, hosted free on GitHub Pages:
 <https://hammer1900.github.io/>
 
-- **Every download goes to the developer.** The "Get the app" button opens the
-  developer's own release page. We never host APKs or other app files.
+- **Every download comes from the developer or F-Droid.** “Download APK”
+  fetches the latest APK straight from the developer's GitHub release or
+  F-Droid's repository (links refreshed hourly by a workflow); “Get the app”
+  opens the developer's release page when no direct link is available. We never
+  host APKs or other app files.
 - **Honest listings.** No star ratings, install counts, charts, reviews or
   sponsored slots. Each listing shows licence, category, platform, source links
   and the date it was last checked.
@@ -86,7 +89,11 @@ Create `data/apps/<id>.json` (one file per app; the filename must match `id`):
   section is simply hidden.
 - `data/live.json` is a committed snapshot of GitHub metadata (owner, release
   date, last push, licence, archived flag). It is not fetched at build time;
-  refresh it by hand when a listing is checked. There is no scheduled workflow.
+  refresh it by hand when a listing is checked. Direct download links live in
+  `data/downloads.json`, refreshed hourly by
+  `.github/workflows/refresh-downloads.yml` (or manually with
+  `GITHUB_TOKEN=... node scripts/refresh-downloads.js`). The workflow commits
+  the file when it changes and dispatches the deploy workflow.
 
 ## Layout
 
@@ -96,6 +103,8 @@ Create `data/apps/<id>.json` (one file per app; the filename must match `id`):
 | `data/apps/*.json` | One manifest per listed app |
 | `data/categories.json` | Fixed category taxonomy, icons and hue per category |
 | `data/live.json` | Committed snapshot of repo metadata for the listings |
+| `data/downloads.json` | Latest direct APK URL per app (refreshed hourly) |
+| `scripts/refresh-downloads.js` | Resolves direct APK links from GitHub / F-Droid |
 | `public/css/site.css` | The dark theme, tokens and components |
 | `public/js/search.js` | Client-side catalogue search (also drives the header box) |
 | `public/js/lightbox.js`, `strips.js` | Screenshot viewer; edge fades on horizontal strips |

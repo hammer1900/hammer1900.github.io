@@ -1,0 +1,20 @@
+{
+  "id": "coffee",
+  "name": "Coffee",
+  "tagline": "Keep your screen on with a quick tile",
+  "description": "Coffee keeps your display awake without changing your device settings. Toggle it from a Quick Settings tile, a button inside the app or a home-screen shortcut, or use it as the assist app.\n\nIt has no ads or tracking and is also published on F-Droid as Kaffee (com.github.muellerma.coffee). The quick tile needs Android 7 or newer.",
+  "repo": "https://github.com/mueller-ma/Coffee",
+  "category": "utility",
+  "license": "Apache-2.0",
+  "fdroid": "com.github.muellerma.coffee",
+  "tags": [
+    "quick tile",
+    "screen",
+    "awake",
+    "display",
+    "caffeine",
+    "kaffee"
+  ],
+  "added": "2026-12-27",
+  "checked": "2026-12-27"
+}

@@ -47,6 +47,18 @@ try {
   console.log('note: no data/live.json, building with manifest data only');
 }
 
+/* Direct APK links, refreshed hourly by scripts/refresh-downloads.js. */
+let downloads = { apps: {} };
+try {
+  downloads = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'downloads.json'), 'utf8'));
+} catch {
+  console.log('note: no data/downloads.json, pages fall back to the release page');
+}
+const directOf = (app) => {
+  const d = downloads.apps && downloads.apps[app.id];
+  return d && /^https:\/\//.test(d.url || '') ? d : null;
+};
+
 const allApps = fs.readdirSync(path.join(ROOT, 'data', 'apps'))
   .filter((f) => f.endsWith('.json'))
   .map((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'apps', f), 'utf8')));
@@ -185,7 +197,7 @@ const siteJsonLd = [
     '@id': SITE_ID,
     name: config.siteName,
     url: `${config.baseUrl}/`,
-    description: 'A hand-picked directory of open-source Android apps and Linux desktop tools. Every link goes to the developer’s own release page.',
+    description: 'A hand-picked directory of open-source Android apps and Linux desktop tools. Download straight from the developer’s release or F-Droid — no store app or account needed.',
     inLanguage: 'en',
     publisher: { '@id': ORG_ID },
   },
@@ -327,7 +339,7 @@ ${content}
       <a href="/about/">About</a>
       <a href="/privacy/">Privacy</a>
     </nav>
-    <p class="footer-note">We never host app files — every download link goes to the developer’s own release page.</p>
+    <p class="footer-note">We never host app files — downloads come straight from the developer’s releases or F-Droid.</p>
     <p class="footer-legal">Independent, editorially curated directory. Not affiliated with Google or with listed developers unless marked “Made by us”. Android and Google Play are trademarks of Google LLC.</p>
   </div>
 </footer>
@@ -466,11 +478,11 @@ function homePage() {
     <div>
       <p class="eyebrow">${plural(apps.length, 'hand-picked app')} · Android &amp; Linux</p>
       <h1>Good open-source apps. No store needed.</h1>
-      <p class="lede">A small, hand-picked shelf for Android and the Linux desktop. Every link goes straight to the developer’s own release page — no store app, no account, no tricks.</p>
+      <p class="lede">A small, hand-picked shelf for Android and the Linux desktop. Every app links straight to the developer’s own release page or a direct APK from GitHub or F-Droid — no store app, no account, no tricks.</p>
       ${searchBox()}
       <ul class="hero-facts" data-hide-on-search>
         <li>${ic('check-circle')}No account, no tracking</li>
-        <li>${ic('arrow-up-right')}Links go to the developer’s releases</li>
+        <li>${ic('arrow-up-right')}Downloads from developers or F-Droid</li>
         <li>${ic('shield')}We never host app files</li>
       </ul>
     </div>
@@ -491,7 +503,7 @@ ${syncedLine()}`;
 
   return page({
     title: config.siteName,
-    description: 'Hand-picked open-source apps for Android and the Linux desktop. No store app or account needed — every link goes to the developer’s own release page.',
+    description: 'Hand-picked open-source apps for Android and the Linux desktop. No store app or account needed — download from the developer’s release or F-Droid.',
     urlPath: '/',
     active: 'home',
     content,
@@ -558,8 +570,8 @@ ${syncedLine()}`;
   if (sort.id !== 'az') head += '<meta name="robots" content="noindex,follow">';
 
   const baseDesc = isAll
-    ? `Browse ${plural(total, 'open-source Android and Linux app')}: icons, licences, source links and downloads straight from each developer.`
-    : `Open-source ${cat.name} apps for Android and Linux — icons, licences, source links and downloads straight from each developer.`;
+    ? `Browse ${plural(total, 'open-source Android and Linux app')}: icons, licences, source links and downloads from developers and F-Droid.`
+    : `Open-source ${cat.name} apps for Android and Linux — icons, licences, source links and downloads from developers and F-Droid.`;
 
   const jsonLd = [];
   if (sort.id === 'az') {
@@ -643,7 +655,9 @@ function appPage(app) {
   const gh = githubSlug(app.repo);
   const plat = platformOf(app);
   const releasesUrl = forge.releases ? `${app.repo}${forge.releases}` : null;
-  const dlHref = releasesUrl || app.download || app.repo;
+  const releaseHref = releasesUrl || app.download || app.repo;
+  const direct = directOf(app);
+  const directHref = direct ? direct.url : null;
 
   const licenseTag = l.license || app.license;
   const archivedTag = l.archived
@@ -674,6 +688,7 @@ ${shots.map((s, i) => `  <a class="shot-link" href="${esc(s)}" aria-label="Scree
     ['scale', 'Licence', 'The rules for using and sharing it', licenseUrl],
   ].filter((link) => link[3]);
   if (app.website) links.unshift(['globe', 'Website', 'The app’s own home page', app.website]);
+  if (directHref) links.unshift(['code', 'Source code', 'Browse the public repository', app.repo]);
 
   const ownerName = ownerOf(app);
   const ownerLine = ownerName
@@ -742,10 +757,15 @@ ${factsStrip}
 ${antiHtml}
 <div class="download-box">
   <div class="download-actions">
-    <a class="btn btn-primary btn-lg" id="get-app" href="${esc(dlHref)}" rel="noopener">${ic('arrow-up-right')}<span>Get the app</span></a>
-    <a class="btn btn-secondary" href="${esc(app.repo)}" rel="noopener">${ic('code')}Source code</a>
+    ${directHref
+      ? `<a class="btn btn-primary btn-lg" id="get-app" href="${esc(directHref)}" rel="noopener">${ic('download')}<span>Download APK</span></a>
+    <a class="btn btn-secondary" href="${esc(releaseHref)}" rel="noopener">${ic('arrow-up-right')}Release page</a>`
+      : `<a class="btn btn-primary btn-lg" id="get-app" href="${esc(releaseHref)}" rel="noopener">${ic('arrow-up-right')}<span>Get the app</span></a>
+    <a class="btn btn-secondary" href="${esc(app.repo)}" rel="noopener">${ic('code')}Source code</a>`}
   </div>
-  <p class="download-note">Opens the developer’s release page on ${esc(forge.label)}. Foss Pantry never hosts app files. <a href="/help/">Need help?</a></p>
+  <p class="download-note">${directHref
+    ? `Downloads the latest APK straight from ${direct.source === 'fdroid' ? 'F-Droid' : 'GitHub'}. Foss Pantry never hosts app files. <a href="/help/">Need help?</a>`
+    : `Opens the developer’s release page on ${esc(forge.label)}. Foss Pantry never hosts app files. <a href="/help/">Need help?</a>`}</p>
 </div>
 ${screenshotsHtml}
 <h2>About this app</h2>
@@ -788,7 +808,7 @@ function helpPage() {
 <div class="prose">
 <h2>Installing on Android</h2>
 <ol class="steps">
-  <li><h3>Tap “Get the app”</h3><p>That opens the developer’s release page on GitHub (or wherever they publish builds). Open the release marked <em>Latest</em> and download the file ending in <code>.apk</code>.</p></li>
+  <li><h3>Tap “Download APK”</h3><p>That downloads the latest APK straight from GitHub or F-Droid. A few listings (mostly Linux tools, or apps without a resolved APK yet) show “Get the app” instead — that opens the developer’s release page, where you pick the release marked <em>Latest</em> and download the file ending in <code>.apk</code>.</p></li>
   <li><h3>Open the downloaded file</h3><p>Pull down your notification shade and tap the download, or find it in your <strong>Files</strong> app.</p></li>
   <li><h3>Answer your phone’s warning</h3><p>Android shows a caution for any app that doesn’t come from the Play Store. That’s normal for an APK. Tap <em>Settings</em>, turn on <em>“Allow from this source”</em>, then go back.</p></li>
   <li><h3>Tap Install</h3><p>If Play Protect says it doesn’t recognise the app, that’s because the developer never submitted it to Google — not a verdict on the app. Continue only if you trust the project and can see its source code.</p></li>
@@ -797,13 +817,13 @@ function helpPage() {
 <div class="callout warn">${ic('alert')}<div><strong>Android developer verification:</strong> Google is rolling out checks for apps installed from outside the Play Store. They have been live in Brazil, Indonesia, Singapore and Thailand since 30 September 2026, with a wider rollout through 2027. Apps whose developers haven’t registered may need extra steps or a short wait before they install. If an app refuses to install, check the developer’s page for current instructions.</div></div>
 <h2>Installing on Linux</h2>
 <p>Desktop listings link to the developer’s own release or install page. That page may also carry Windows and macOS files, so pick the package that matches your system. Some tools ship as a binary, some as an AppImage or a package for your distro, and some ask you to build from source — follow the developer’s instructions there.</p>
-<h2>Why the button says “Get the app”</h2>
-<p>Because this is a list, not a store. It sends you to the developer’s page, where the real download lives. Foss Pantry never hosts APKs or other app files, and doesn’t install anything for you.</p>
+<h2>Why the buttons say “Download APK” or “Get the app”</h2>
+<p>Because this is a list, not a store. “Download APK” fetches the file straight from the developer’s GitHub release or F-Droid’s repository; “Get the app” opens the developer’s release page when there is no direct link. Either way the file comes from them, never from us. Foss Pantry never hosts APKs or other app files, and doesn’t install anything for you.</p>
 <h2>Questions people ask</h2>
 <div class="faq-list">
-${faq('Do I need F-Droid or Obtainium to install these apps?', 'No. Every listing links to the developer’s own release page, where you can download the release directly. F-Droid, Obtainium or another installer can be handy if you want to track updates, but nothing on this site requires them.')}
+${faq('Do I need F-Droid or Obtainium to install these apps?', 'No. Most listings download the APK straight from the developer’s release or F-Droid; the rest open the developer’s release page. F-Droid, Obtainium or another installer can be handy if you want to track updates, but nothing on this site requires them.')}
 ${faq('What’s an APK?', 'It’s the install file for an Android app, a bit like <code>.exe</code> on Windows. When you download an APK and open it, Android installs the app.')}
-${faq('Is this safe?', 'We don’t audit code and we don’t scan APKs. Every app here is open source with a public repository and licence, and every download comes from the developer’s own page rather than from us. Only install what you trust — the source code is the real safety signal.')}
+${faq('Is this safe?', 'We don’t audit code and we don’t scan APKs. Every app here is open source with a public repository and licence, and every download comes straight from the developer’s release or F-Droid’s repository rather than from us. Only install what you trust — the source code is the real safety signal.')}
 ${faq('Why are there no star ratings, install counts or charts?', 'We don’t have real ratings or install numbers, and inventing them would be dishonest. Each listing shows facts we can stand behind: licence, category, platform, source and the date we last checked it.')}
 ${faq('What does “Made by us” mean?', 'The app is built by the people who run this pantry. It is held to the same listing bar as everything else. Any other listing is “Added by us” — picked because it seemed worth sharing, not made by us.')}
 ${faq('An app is missing, wrong, or shouldn’t be listed. What now?', `Open an issue on the <a href="${esc(registryUrl)}/issues" rel="noopener">site’s GitHub repository</a>. We fix or remove listings on request.`)}
@@ -832,8 +852,8 @@ function aboutPage() {
 </section>
 <div class="prose">
 <h2>The whole idea</h2>
-<p>Every listing is a small JSON file in ${registryReady ? `<a href="${esc(registryUrl)}" rel="noopener">a public GitHub repository</a>` : 'a public GitHub repository'}. Each one gives an icon, a plain description, the licence, a category and a link to the developer’s release page. The site is generated from those files, so it is fast and static, and it works with JavaScript switched off.</p>
-<p>Downloads are <strong>not</strong> hosted here. “Get the app” opens the developer’s own release page; the file comes from them, not from us. Icons and screenshots are copied from each project’s own repository, resized, and stored here so the pages don’t pull images from other servers.</p>
+<p>Every listing is a small JSON file in ${registryReady ? `<a href="${esc(registryUrl)}" rel="noopener">a public GitHub repository</a>` : 'a public GitHub repository'}. Each one gives an icon, a plain description, the licence, a category and the developer’s release page; an hourly job also records the latest direct APK link from GitHub or F-Droid. The site is generated from those files, so it is fast and static, and it works with JavaScript switched off.</p>
+<p>Downloads are <strong>not</strong> hosted here. “Download APK” fetches the file straight from the developer’s GitHub release or F-Droid’s repository; “Get the app” and “Release page” open the developer’s own pages. The file comes from them, not from us. Icons and screenshots are copied from each project’s own repository, resized, and stored here so the pages don’t pull images from other servers.</p>
 <p>The <strong>Recommended by us</strong> shelf is the owner’s own shortlist: the apps we build and the apps we actually use day to day. The badge on each listing still says who made it.</p>
 <h2>What gets listed</h2>
 <ul>
@@ -852,14 +872,14 @@ function aboutPage() {
 <h2>Corrections and removal</h2>
 <p>If a listing is wrong, out of date, or you’d like it changed or removed, ${registryReady ? `<a href="${esc(registryUrl)}/issues" rel="noopener">open an issue on the repository</a>` : 'open an issue on the repository'}. Developers are welcome to ask for updates or for their listing to be taken down.</p>
 <h2>How this is different from F-Droid or a store</h2>
-<p><a href="https://f-droid.org/" rel="noopener">F-Droid</a> is an app repository and a store client: it builds and signs its own copies of apps, and you install it to browse and update them. Foss Pantry is only a list. It has no client app, no repository of app files and no install button of its own — it sends you to the developer’s release page. Installer apps such as Obtainium work on your phone to track releases; this site is just a website you can read in any browser.</p>
+<p><a href="https://f-droid.org/" rel="noopener">F-Droid</a> is an app repository and a store client: it builds and signs its own copies of apps, and you install it to browse and update them. Foss Pantry is only a list. It has no client app, no repository of app files and no install button of its own — it links to the developer’s release page or a direct APK from GitHub or F-Droid. Installer apps such as Obtainium work on your phone to track releases; this site is just a website you can read in any browser.</p>
 <h2>Credit where it’s due</h2>
 <p>The site generator is a trimmed and restyled fork of <a href="https://github.com/ForPublicOrg/opensourceplaystore" rel="noopener">Open Source Play Store</a> (MIT). The icons and descriptions are the developers’ own; the list is our taste. Android and Google Play are trademarks of Google LLC.</p>
 </div>`;
 
   return page({
     title: 'About',
-    description: 'How Foss Pantry works: a hand-picked, static directory of open-source Android and Linux apps that links to each developer’s release page.',
+    description: 'How Foss Pantry works: a hand-picked, static directory of open-source Android and Linux apps that link to each developer’s release page or a direct GitHub/F-Droid APK.',
     urlPath: '/about/',
     active: 'about',
     content,
@@ -882,7 +902,7 @@ function privacyPage() {
 <h2>Hosting</h2>
 <p>The site is served by GitHub Pages. Like any web host, GitHub may keep standard server logs (such as IP address, browser details and requested pages) to operate and secure its service, under GitHub’s own privacy policy. We don’t run any analytics of our own and don’t use those logs.</p>
 <h2>When you leave this site</h2>
-<p>“Get the app”, “Source code” and the other links open the developer’s own pages on GitHub, F-Droid, a project website or another host. Those sites have their own privacy policies. The apps you install are made by their developers and are covered by their policies, not this one.</p>
+<p>“Download APK”, “Get the app”, “Source code” and the other links open files or pages on GitHub, F-Droid, a project website or another host. Those sites have their own privacy policies. The apps you install are made by their developers and are covered by their policies, not this one.</p>
 <h2>Questions</h2>
 <p>Open an issue on the <a href="${esc(registryUrl)}/issues" rel="noopener">site’s GitHub repository</a>. Issues are public, so don’t include anything private.</p>
 <p class="meta-line">Last updated December 27, 2026</p>

@@ -57,8 +57,10 @@ Dark only for v1. No theme toggle, bottom nav, PWA install, emoji or gradients.
   "Made by us" or "Added by us — not the developer, not affiliated" — archived
   tag, "By owner · Android/Linux · free and open source") → 4-cell facts strip
   (Licence · Category · Platform · Checked) → optional anti-feature callout →
-  download box ("Get the app ↗" primary + "Source code" secondary; note: opens
-  the developer's release page, we never host app files) → screenshots strip
+  download box ("Download APK" primary linking to the direct GitHub/F-Droid
+  APK from `data/downloads.json` + "Release page" secondary; or "Get the app"
+  release-page primary + "Source code" secondary when no direct link exists;
+  note says we never host app files) → screenshots strip
   (scroll-snap, lightbox, hidden when absent) → About → optional "Why it's
   here" → "Source & licence" link list → "More in <category>" (shared tags,
   then A–Z) → checked line → "Suggest an edit" / "Report this listing" issue
@@ -70,7 +72,9 @@ Dark only for v1. No theme toggle, bottom nav, PWA install, emoji or gradients.
 
 ## Content rules that show in the UI
 
-- "Get the app", never "Install". Download goes to the developer's release page.
+- "Download APK" / "Get the app", never "Install". Downloads come straight from
+  GitHub or F-Droid when resolved; otherwise the button opens the developer's
+  release page. Never hosted by us.
 - No ratings, star counts, download counts, charts, reviews, "Editor's
   Choice", price or sponsored slots. "Made by us" and "Added by us" are first
   class metadata.
