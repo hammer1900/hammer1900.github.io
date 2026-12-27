@@ -18461,32 +18461,6 @@
    },
    "apkCount": 4
   },
-  "opencode-mobile": {
-   "stars": 394,
-   "owner": "dzianisv",
-   "createdAt": "2026-05-17T19:52:10Z",
-   "pushedAt": "2026-12-24T23:08:50Z",
-   "archived": false,
-   "hasDiscussions": false,
-   "license": "MIT",
-   "syncedAt": "2026-12-27T05:51:17.790Z",
-   "releaseTag": "v0.4.36",
-   "releaseDate": "2026-12-23T11:01:38Z",
-   "apk": {
-    "name": "app-release-fdroid.apk",
-    "url": "https://github.com/dzianisv/opencode-mobile/releases/download/v0.4.36/app-release-fdroid.apk",
-    "size": 94884999
-   },
-   "apkCount": 2,
-   "icon": "https://raw.githubusercontent.com/dzianisv/opencode-mobile/main/fastlane/metadata/android/en-US/images/icon.png",
-   "screenshots": [
-    "https://raw.githubusercontent.com/dzianisv/opencode-mobile/main/fastlane/metadata/android/en-US/images/phoneScreenshots/01.png",
-    "https://raw.githubusercontent.com/dzianisv/opencode-mobile/main/fastlane/metadata/android/en-US/images/phoneScreenshots/02.png",
-    "https://raw.githubusercontent.com/dzianisv/opencode-mobile/main/fastlane/metadata/android/en-US/images/phoneScreenshots/03.png",
-    "https://raw.githubusercontent.com/dzianisv/opencode-mobile/main/fastlane/metadata/android/en-US/images/phoneScreenshots/04.png",
-    "https://raw.githubusercontent.com/dzianisv/opencode-mobile/main/fastlane/metadata/android/en-US/images/phoneScreenshots/05.png"
-   ]
-  },
   "opencook": {
    "stars": 86,
    "owner": "oliexdev",

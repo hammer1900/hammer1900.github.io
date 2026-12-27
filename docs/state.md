@@ -8,6 +8,7 @@
   `public/img/apps/` (retry pass needed for any remaining missing assets).
 - 2026-12-27: Discovery pass (English Phase 1): home/category copy tuned, per-category intros added, Help/About answer "F-Droid/Obtainium?" and "how is this different"; OG/Twitter cards with self-hosted `public/img/og-default.jpg` + `logo-512.png`; JSON-LD extended (Organization, WebSite, BreadcrumbList, SoftwareApplication, ItemList); sitemap `lastmod`; robots.txt lists AI crawlers; IndexNow key + post-deploy ping job; verification meta placeholders in `site.config.json`. No analytics added.
 - 2026-12-27: Deployed discovery pass (`fe7a2b0`): workflow build + deploy + IndexNow ping all green. Google Search Console property `https://hammer1900.github.io/` verified via HTML tag (`verification.google` in `site.config.json`); `sitemap.xml` submitted (89 URLs) — GSC first showed "Couldn't fetch" immediately after submit; live sitemap returns 200 `application/xml` and Bing fetched all 89, so treat as transient and resubmit/wait. Bing Webmaster Tools imported from GSC: sitemap status Success, 89 URLs discovered. No analytics; GSC/Bing are the measurement layer.
+- 2026-12-27: Removed `opencode-mobile` (OpenCode Mobile) and `hermes-mobile` (Hermes Mobile): their repos are not actually available on GitHub / they are closed source, so they fail the listing bar. Manifests, local assets and `data/live.json` entries removed; site is now 70 listings / 114 pages.
 - Built 116 pages / 72 listings after adding the owner's picks (FlClash, Bitwarden, Morphe, AnkiDroid, F-Droid, LocalSend, PixelBoard, Hail, OpenCode Mobile, Hermes Mobile, Tailscale) and turning the house shelf into **Recommended by us** (house + picks).
 - Excluded after checking: ClevCalc (closed source), AnyAPK (no licence file).
 
@@ -28,4 +29,3 @@
 - More Linux picks via owner recommendations (manifest `platform: "linux"`).
 - More Android apps as they pass the listing bar.
 - Optional editorial roundups; claimed listings only if developers ask.
-- Verify which Hermes app the owner meant (listed Hermes Mobile by Hy4ri); swap if different.
