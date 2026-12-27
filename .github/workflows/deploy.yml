@@ -43,3 +43,17 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping IndexNow with sitemap URLs
+        run: |
+          KEY='1e2bc0edb356bf10d9c95938e5e63f58'
+          curl -fsS https://hammer1900.github.io/sitemap.xml -o sitemap.xml
+          URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' | jq -R . | jq -s .)
+          curl -fsS -X POST 'https://api.indexnow.org/indexnow' \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            -d "{\"host\":\"hammer1900.github.io\",\"key\":\"$KEY\",\"keyLocation\":\"https://hammer1900.github.io/$KEY.txt\",\"urlList\":$URLS}" \
+            || echo "::warning::IndexNow ping failed — the site is deployed; Bing will pick it up from the sitemap."

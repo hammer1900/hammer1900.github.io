@@ -4,69 +4,79 @@
     "name": "Games",
     "icon": "gamepad",
     "blurb": "Play something fun",
-    "hue": 217
+    "hue": 217,
+    "intro": "Open-source puzzle games, strategy classics and retro arcade ports for Android and the Linux desktop. Each listing links to the project’s own releases, so there is no store account in the way."
   },
   {
     "id": "media",
     "name": "Music & Video",
     "icon": "play",
     "blurb": "Watch and listen",
-    "hue": 340
+    "hue": 340,
+    "intro": "Open-source players, music apps and video tools for Android and Linux. From local playback to streaming your own library, these picks come straight from their developers’ release pages."
   },
   {
     "id": "social",
     "name": "Chat & Social",
     "icon": "chat",
     "blurb": "Talk with people",
-    "hue": 190
+    "hue": 190,
+    "intro": "Open-source chat, messaging and social apps for Android and the Linux desktop. These listings point to each project’s own releases — no store app or account needed to find them."
   },
   {
     "id": "tools",
     "name": "Tools",
     "icon": "wrench",
     "blurb": "Handy helpers",
-    "hue": 28
+    "hue": 28,
+    "intro": "Open-source utilities and handy helpers for Android and Linux — file managers, keyboards, terminals, backup and everyday tools. Every link goes to the developer’s own release page."
   },
   {
     "id": "security",
     "name": "Privacy & Security",
     "icon": "shield",
     "blurb": "Stay safe",
-    "hue": 150
+    "hue": 150,
+    "intro": "Open-source password managers, two-factor authenticators, firewalls and privacy tools for Android and Linux. Each app is listed with its licence and a link to the developer’s releases."
   },
   {
     "id": "internet",
     "name": "Internet",
     "icon": "globe",
     "blurb": "Browse and mail",
-    "hue": 200
+    "hue": 200,
+    "intro": "Open-source browsers, mail clients, feed readers and network tools for Android and Linux. Browse, sync and connect using apps published by their own developers."
   },
   {
     "id": "education",
     "name": "Learning",
     "icon": "book-open",
     "blurb": "Get smarter",
-    "hue": 48
+    "hue": 48,
+    "intro": "Open-source learning tools, flashcards, readers and reference apps for Android and Linux. Good for students and curious people who prefer software they can inspect and share."
   },
   {
     "id": "productivity",
     "name": "Productivity",
     "icon": "check-square",
     "blurb": "Get things done",
-    "hue": 95
+    "hue": 95,
+    "intro": "Open-source task managers, notes, calendars and office tools for Android and the Linux desktop. Hand-picked for getting things done without a store account."
   },
   {
     "id": "maps",
     "name": "Maps & Travel",
     "icon": "map-pin",
     "blurb": "Find your way",
-    "hue": 170
+    "hue": 170,
+    "intro": "Open-source navigation, transport and travel helpers for Android and Linux. Each listing links to the project’s own releases and source code."
   },
   {
     "id": "reading",
     "name": "Books & Reading",
     "icon": "book",
     "blurb": "Read anything",
-    "hue": 8
+    "hue": 8,
+    "intro": "Open-source e-book readers, comic readers and document tools for Android and Linux. Read your own files without a store account or lock-in."
   }
 ]

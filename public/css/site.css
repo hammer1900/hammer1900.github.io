@@ -608,6 +608,7 @@ kbd {
 .page-head { padding: 28px 0 4px; }
 .page-head h1 { margin-bottom: 0.2em; }
 .page-head > p { color: var(--text-2); margin: 0 0 18px; font-size: 1.05rem; max-width: 60ch; }
+.page-head > p.cat-intro { color: var(--text); font-size: 1rem; line-height: 1.6; max-width: 68ch; margin-top: -6px; }
 .page-head .search-box { margin-top: 4px; }
 .cat-mark {
   width: 48px;

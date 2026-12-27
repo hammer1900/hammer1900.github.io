@@ -143,6 +143,54 @@ function absoluteUrl(u) {
   return /^https?:/.test(u) ? u : config.baseUrl + u;
 }
 
+/* Last editorial change to Help / About / Privacy (sitemap lastmod). */
+const EDITORIAL_DATE = '2026-12-27';
+
+const maxDate = (dates) => dates
+  .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d || ''))
+  .sort()
+  .at(-1) || '';
+
+function breadcrumbList(items) {
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: item.name,
+      item: config.baseUrl + item.urlPath,
+    })),
+  };
+}
+
+/* Site-wide entities, declared once on the home page and referenced by @id. */
+const ORG_ID = `${config.baseUrl}/#organization`;
+const SITE_ID = `${config.baseUrl}/#website`;
+const siteJsonLd = [
+  {
+    '@type': 'Organization',
+    '@id': ORG_ID,
+    name: config.siteName,
+    url: `${config.baseUrl}/`,
+    logo: {
+      '@type': 'ImageObject',
+      url: `${config.baseUrl}/img/logo-512.png`,
+      width: 512,
+      height: 512,
+    },
+    ...(registryReady ? { sameAs: [registryUrl] } : {}),
+  },
+  {
+    '@type': 'WebSite',
+    '@id': SITE_ID,
+    name: config.siteName,
+    url: `${config.baseUrl}/`,
+    description: 'A hand-picked directory of open-source Android apps and Linux desktop tools. Every link goes to the developer’s own release page.',
+    inLanguage: 'en',
+    publisher: { '@id': ORG_ID },
+  },
+];
+
 function fmtDate(iso) {
   if (!iso) return '';
   const d = new Date(String(iso).length === 10 ? `${iso}T00:00:00Z` : iso);
@@ -209,9 +257,18 @@ const NAV_SEARCH = `<form class="nav-search" action="/apps/" role="search">
         <div class="nav-results" id="nav-search-results" role="listbox" aria-label="Search results" hidden></div>
       </form>`;
 
-function page({ title, description, urlPath, active, content, scripts = [], navSearch = true, head = '', image = '', mainClass = '' }) {
+function page({ title, description, urlPath, active, content, scripts = [], navSearch = true, head = '', mainClass = '', jsonLd = [] }) {
   const fullTitle = urlPath === '/' ? `${config.siteName} · ${config.tagline}` : `${title} · ${config.siteName}`;
   const canonical = config.baseUrl + urlPath;
+  const ogImage = absoluteUrl('/img/og-default.jpg');
+  const verify = config.verification || {};
+  const verifyTags = [
+    verify.google ? `<meta name="google-site-verification" content="${esc(verify.google)}">` : '',
+    verify.bing ? `<meta name="msvalidate.01" content="${esc(verify.bing)}">` : '',
+  ].filter(Boolean).join('\n');
+  const ldTag = jsonLd.length
+    ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': jsonLd }).replace(/</g, '\\u003c')}</script>`
+    : '';
   const current = (item) => (active && item.key === active ? ' aria-current="page"' : '');
   const pageScripts = (navSearch && scripts.indexOf('/js/search.js') === -1
     ? ['/js/search.js'].concat(scripts)
@@ -229,11 +286,21 @@ function page({ title, description, urlPath, active, content, scripts = [], navS
 <link rel="preload" href="${FONT_URL}" as="font" type="font/woff2" crossorigin>
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0b0d10">
-<meta property="og:title" content="${esc(fullTitle)}">
+${verifyTags ? verifyTags + '\n' : ''}<meta property="og:title" content="${esc(fullTitle)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(canonical)}">
 <meta property="og:type" content="website">
-${image ? `<meta property="og:image" content="${esc(image)}">\n` : ''}${head ? head + '\n' : ''}<noscript><style>.search-box,.nav-search,.search-clear{display:none}</style></noscript>
+<meta property="og:site_name" content="${esc(config.siteName)}">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="${esc(ogImage)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(`${config.siteName} — ${config.tagline}`)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(fullTitle)}">
+<meta name="twitter:description" content="${esc(description)}">
+<meta name="twitter:image" content="${esc(ogImage)}">
+${ldTag ? ldTag + '\n' : ''}${head ? head + '\n' : ''}<noscript><style>.search-box,.nav-search,.search-clear{display:none}</style></noscript>
 <style>${CSS}</style>
 </head>
 <body>
@@ -424,12 +491,13 @@ ${syncedLine()}`;
 
   return page({
     title: config.siteName,
-    description: 'A hand-picked shelf of open-source Android apps and Linux tools. Every link goes to the developer’s own release page. No account needed.',
+    description: 'Hand-picked open-source apps for Android and the Linux desktop. No store app or account needed — every link goes to the developer’s own release page.',
     urlPath: '/',
     active: 'home',
     content,
     scripts: ['/js/search.js', '/js/strips.js'],
     navSearch: false,
+    jsonLd: siteJsonLd,
   });
 }
 
@@ -466,11 +534,15 @@ function catalogPage({ cat, sort, pageNum, pageApps, total, totalPages }) {
   ${paginationNav(catId, sort.id, pageNum, totalPages)}
 </div>`;
 
+  const catIntro = cat && cat.intro && pageNum === 1 && sort.id === 'az'
+    ? `<p class="cat-intro">${esc(cat.intro)}</p>` : '';
+
   const content = `
 <section class="page-head">
   ${catMark}
   <h1>${heroTitle}</h1>
   <p>${heroSub}</p>
+  ${catIntro}
   ${isAll ? searchBox() : ''}
 </section>
 ${categoryChips(catId, isAll)}
@@ -489,6 +561,27 @@ ${syncedLine()}`;
     ? `Browse ${plural(total, 'open-source Android and Linux app')}: icons, licences, source links and downloads straight from each developer.`
     : `Open-source ${cat.name} apps for Android and Linux — icons, licences, source links and downloads straight from each developer.`;
 
+  const jsonLd = [];
+  if (sort.id === 'az') {
+    jsonLd.push(breadcrumbList(isAll
+      ? [{ name: 'Home', urlPath: '/' }, { name: 'All apps', urlPath: '/apps/' }]
+      : [{ name: 'Home', urlPath: '/' }, { name: 'All apps', urlPath: '/apps/' }, { name: cat.name, urlPath: `/category/${cat.id}/` }]));
+    if (pageApps.length) {
+      jsonLd.push({
+        '@type': 'ItemList',
+        name: `${isAll ? 'All apps' : `${cat.name} apps`}${pageNum > 1 ? ` — page ${pageNum}` : ''}`,
+        url: config.baseUrl + urlPath,
+        numberOfItems: total,
+        itemListElement: pageApps.map((a, i) => ({
+          '@type': 'ListItem',
+          position: first + i,
+          url: `${config.baseUrl}/app/${a.id}/`,
+          name: a.name,
+        })),
+      });
+    }
+  }
+
   return page({
     title: (isAll ? 'All apps' : cat.name) + (sortSuffix ? ` · ${sortSuffix}` : '') + pageSuffix,
     description: baseDesc + (sortSuffix ? ` Sorted: ${sortSuffix}.` : '') + (pageNum > 1 ? ` Page ${pageNum} of ${totalPages}.` : ''),
@@ -498,6 +591,7 @@ ${syncedLine()}`;
     scripts: isAll ? ['/js/search.js', '/js/strips.js'] : ['/js/strips.js'],
     navSearch: !isAll,
     head,
+    jsonLd,
   });
 }
 
@@ -612,7 +706,6 @@ ${shots.map((s, i) => `  <a class="shot-link" href="${esc(s)}" aria-label="Scree
 </section>` : '';
 
   const ld = {
-    '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
     name: app.name,
     description: app.tagline,
@@ -624,7 +717,11 @@ ${shots.map((s, i) => `  <a class="shot-link" href="${esc(s)}" aria-label="Scree
     sameAs: app.repo,
     isAccessibleForFree: true,
   };
-  const ldScript = `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`;
+  const crumbs = breadcrumbList([
+    { name: 'Home', urlPath: '/' },
+    { name: cat.name, urlPath: `/category/${cat.id}/` },
+    { name: app.name, urlPath: `/app/${app.id}/` },
+  ]);
 
   const content = `
 <a class="back-link" href="/apps/">${ic('arrow-left')}All apps</a>
@@ -669,8 +766,7 @@ ${adminLinks}`;
     active: null,
     content,
     scripts: shots.length ? ['/js/strips.js', '/js/lightbox.js'] : ['/js/strips.js'],
-    head: ldScript,
-    image: absoluteUrl(iconUrl(app, 192)),
+    jsonLd: [ld, crumbs],
     mainClass: 'app-page',
   });
 }
@@ -701,6 +797,7 @@ function helpPage() {
 <p>Because this is a list, not a store. It sends you to the developer’s page, where the real download lives. Foss Pantry never hosts APKs or other app files, and doesn’t install anything for you.</p>
 <h2>Questions people ask</h2>
 <div class="faq-list">
+${faq('Do I need F-Droid or Obtainium to install these apps?', 'No. Every listing links to the developer’s own release page, where you can download the release directly. F-Droid, Obtainium or another installer can be handy if you want to track updates, but nothing on this site requires them.')}
 ${faq('What’s an APK?', 'It’s the install file for an Android app, a bit like <code>.exe</code> on Windows. When you download an APK and open it, Android installs the app.')}
 ${faq('Is this safe?', 'We don’t audit code and we don’t scan APKs. Every app here is open source with a public repository and licence, and every download comes from the developer’s own page rather than from us. Only install what you trust — the source code is the real safety signal.')}
 ${faq('Why are there no star ratings, install counts or charts?', 'We don’t have real ratings or install numbers, and inventing them would be dishonest. Each listing shows facts we can stand behind: licence, category, platform, source and the date we last checked it.')}
@@ -713,10 +810,11 @@ ${faq('Why does this site exist?', 'It’s a small shelf of things we actually r
 
   return page({
     title: 'Help',
-    description: 'How to install an open-source Android APK or Linux app, what the warnings mean, and answers to common questions.',
+    description: 'How to install an open-source Android APK or Linux app without the Play Store, what the warnings mean, and answers to common questions.',
     urlPath: '/help/',
     active: 'help',
     content,
+    jsonLd: [breadcrumbList([{ name: 'Home', urlPath: '/' }, { name: 'Help', urlPath: '/help/' }])],
   });
 }
 
@@ -749,6 +847,8 @@ function aboutPage() {
 </ul>
 <h2>Corrections and removal</h2>
 <p>If a listing is wrong, out of date, or you’d like it changed or removed, ${registryReady ? `<a href="${esc(registryUrl)}/issues" rel="noopener">open an issue on the repository</a>` : 'open an issue on the repository'}. Developers are welcome to ask for updates or for their listing to be taken down.</p>
+<h2>How this is different from F-Droid or a store</h2>
+<p><a href="https://f-droid.org/" rel="noopener">F-Droid</a> is an app repository and a store client: it builds and signs its own copies of apps, and you install it to browse and update them. Foss Pantry is only a list. It has no client app, no repository of app files and no install button of its own — it sends you to the developer’s release page. Installer apps such as Obtainium work on your phone to track releases; this site is just a website you can read in any browser.</p>
 <h2>Credit where it’s due</h2>
 <p>The site generator is a trimmed and restyled fork of <a href="https://github.com/ForPublicOrg/opensourceplaystore" rel="noopener">Open Source Play Store</a> (MIT). The icons and descriptions are the developers’ own; the list is our taste. Android and Google Play are trademarks of Google LLC.</p>
 </div>`;
@@ -759,6 +859,7 @@ function aboutPage() {
     urlPath: '/about/',
     active: 'about',
     content,
+    jsonLd: [breadcrumbList([{ name: 'Home', urlPath: '/' }, { name: 'About', urlPath: '/about/' }])],
   });
 }
 
@@ -789,6 +890,7 @@ function privacyPage() {
     urlPath: '/privacy/',
     active: null,
     content,
+    jsonLd: [breadcrumbList([{ name: 'Home', urlPath: '/' }, { name: 'Privacy', urlPath: '/privacy/' }])],
   });
 }
 
@@ -813,11 +915,17 @@ function notFoundPage() {
 
 /* ---------------- sitemap, robots, index ---------------- */
 
-function sitemap(catalogRoutes) {
-  const urls = ['/', '/help/', '/about/', '/privacy/', ...catalogRoutes, ...apps.map((a) => `/app/${a.id}/`)];
+const AI_CRAWLERS = [
+  'GPTBot', 'OAI-SearchBot', 'ChatGPT-User',
+  'ClaudeBot', 'Claude-SearchBot', 'Claude-User',
+  'PerplexityBot', 'Perplexity-User',
+  'Google-Extended', 'CCBot',
+];
+
+function sitemap(entries) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${config.baseUrl}${u}</loc></url>`).join('\n')}
+${entries.map(({ url, lastmod }) => `  <url><loc>${config.baseUrl}${url}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`).join('\n')}
 </urlset>
 `;
 }
@@ -838,7 +946,7 @@ let pageCount = 0;
 write('index.html', homePage());
 pageCount++;
 
-const catalogRoutes = [];
+const catalogEntries = [];
 const catalogTargets = [
   { cat: null, list: apps },
   ...categories.map((cat) => ({ cat, list: apps.filter((a) => a.category === cat.id) })),
@@ -850,7 +958,9 @@ for (const { cat, list } of catalogTargets) {
     const totalPages = Math.max(1, Math.ceil(sorted.length / PER_PAGE));
     for (let pageNum = 1; pageNum <= totalPages; pageNum++) {
       const urlPath = catalogUrl(cat && cat.id, sort.id, pageNum);
-      if (sort.id === 'az') catalogRoutes.push(urlPath);
+      if (sort.id === 'az') {
+        catalogEntries.push({ url: urlPath, lastmod: maxDate(list.map(checkedOf)) });
+      }
       write(`${urlPath.slice(1)}index.html`, catalogPage({
         cat, sort, pageNum,
         pageApps: sorted.slice((pageNum - 1) * PER_PAGE, pageNum * PER_PAGE),
@@ -871,8 +981,21 @@ write('about/index.html', aboutPage());
 write('privacy/index.html', privacyPage());
 write('404.html', notFoundPage());
 pageCount += 4;
-write('sitemap.xml', sitemap(catalogRoutes));
-write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${config.baseUrl}/sitemap.xml\n`);
+write('sitemap.xml', sitemap([
+  { url: '/', lastmod: maxDate(apps.map(checkedOf)) },
+  { url: '/help/', lastmod: EDITORIAL_DATE },
+  { url: '/about/', lastmod: EDITORIAL_DATE },
+  { url: '/privacy/', lastmod: EDITORIAL_DATE },
+  ...catalogEntries,
+  ...apps.map((a) => ({ url: `/app/${a.id}/`, lastmod: checkedOf(a) })),
+]));
+write('robots.txt', `User-agent: *
+Allow: /
+
+# Search and AI answer crawlers: welcome.
+${AI_CRAWLERS.map((u) => `User-agent: ${u}\nAllow: /\n`).join('\n')}
+Sitemap: ${config.baseUrl}/sitemap.xml
+`);
 write('.nojekyll', '');
 write('index.json', JSON.stringify(sortedApps.map((a) => ({ id: a.id, name: a.name, repo: a.repo, platform: platformOf(a) })), null, 1));
 

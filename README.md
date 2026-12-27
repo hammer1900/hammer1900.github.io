@@ -32,6 +32,28 @@ node scripts/serve.js      # preview at http://localhost:8080
 Pushing to `main` runs the same build and deploys `dist/` with GitHub Actions
 (`.github/workflows/deploy.yml`).
 
+## Search and AI discovery
+
+The build writes `sitemap.xml` (with `lastmod` taken from listing dates),
+`robots.txt` (allows search and AI crawlers, points at the sitemap), canonical
+URLs, Open Graph / Twitter cards with a self-hosted share image
+(`public/img/og-default.jpg`), and JSON-LD (`Organization`, `WebSite`,
+`BreadcrumbList`, `SoftwareApplication`, `ItemList`). After each successful
+deploy a workflow job pings IndexNow with the sitemap URLs.
+
+To verify the site without adding any runtime script:
+
+1. Add the URL-prefix property `https://hammer1900.github.io/` in Google Search
+   Console and copy its HTML-tag content value into
+   `site.config.json` → `verification.google`.
+2. Add the same site in Bing Webmaster Tools (or import from Search Console)
+   and copy its `msvalidate.01` value into `verification.bing`.
+3. Run `node build.js`, push, then submit `https://hammer1900.github.io/sitemap.xml`
+   in both dashboards.
+
+No analytics scripts are added; Search Console and Bing Webmaster are the
+measurement layer. IndexNow key file: `public/1e2bc0edb356bf10d9c95938e5e63f58.txt`.
+
 ## Add or edit an app
 
 Create `data/apps/<id>.json` (one file per app; the filename must match `id`):

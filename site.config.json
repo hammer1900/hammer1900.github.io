@@ -3,5 +3,9 @@
   "tagline": "Good open-source apps for Android and the Linux desktop.",
   "baseUrl": "https://hammer1900.github.io",
   "registryRepo": "hammer1900/hammer1900.github.io",
-  "registryBranch": "main"
+  "registryBranch": "main",
+  "verification": {
+    "google": "oF_Kf9WnjdU7GeoUlBrzDHdjqe8riUiBf6aPvT8zL_4",
+    "bing": ""
+  }
 }
