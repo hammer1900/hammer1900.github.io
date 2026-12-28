@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T20:45:25.259Z",
+  "fetchedAt": "2026-12-28T09:56:47.425Z",
   "apps": {
     "aegis": {
       "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
@@ -106,12 +106,12 @@
       "resolvedAt": "2026-12-27T15:11:36.036Z"
     },
     "done-launcher": {
-      "url": "https://github.com/hammer1900/done-launcher/releases/download/v1.1.0/app-release.apk",
+      "url": "https://github.com/hammer1900/done-launcher/releases/download/v1.2.0/app-release.apk",
       "source": "github",
-      "release": "v1.1.0",
+      "release": "v1.2.0",
       "asset": "app-release.apk",
-      "size": 25586081,
-      "resolvedAt": "2026-12-27T15:11:36.374Z"
+      "size": 25624457,
+      "resolvedAt": "2026-12-28T09:56:35.374Z"
     },
     "duckduckgo": {
       "url": "https://github.com/duckduckgo/Android/releases/download/5.308.0/duckduckgo-5.308.0-play-release.apk",
@@ -386,12 +386,12 @@
       "resolvedAt": "2026-12-27T15:11:54.327Z"
     },
     "pixelboard": {
-      "url": "https://github.com/Akshayykadam/PixelBoard/releases/download/1.4.2/PixelBoard-1.4.2.apk",
+      "url": "https://github.com/Akshayykadam/PixelBoard/releases/download/1.4.3/PixelBoard-1.4.3.apk",
       "source": "github",
-      "release": "1.4.2",
-      "asset": "PixelBoard-1.4.2.apk",
-      "size": 86803611,
-      "resolvedAt": "2026-12-27T15:11:54.703Z"
+      "release": "1.4.3",
+      "asset": "PixelBoard-1.4.3.apk",
+      "size": 129550691,
+      "resolvedAt": "2026-12-28T09:56:43.028Z"
     },
     "readyou": {
       "url": "https://github.com/ReadYouApp/ReadYou/releases/download/0.16.2/ReadYou-0.16.2-091c9207-signed.apk",
