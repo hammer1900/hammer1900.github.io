@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T09:56:47.425Z",
+  "fetchedAt": "2026-12-29T12:46:15.463Z",
   "apps": {
     "aegis": {
       "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
@@ -346,12 +346,12 @@
       "resolvedAt": "2026-12-27T15:11:52.005Z"
     },
     "openreads": {
-      "url": "https://github.com/mateusz-bak/openreads/releases/download/v2.13.0/openreads-v2.13.0-arm64-v8a-release.apk",
+      "url": "https://github.com/mateusz-bak/openreads/releases/download/v2.14.0/openreads-v2.14.0-arm64-v8a-release.apk",
       "source": "github",
-      "release": "v2.13.0",
-      "asset": "openreads-v2.13.0-arm64-v8a-release.apk",
-      "size": 31101247,
-      "resolvedAt": "2026-12-27T15:11:52.390Z"
+      "release": "v2.14.0",
+      "asset": "openreads-v2.14.0-arm64-v8a-release.apk",
+      "size": 31229054,
+      "resolvedAt": "2026-12-29T12:46:09.118Z"
     },
     "owntracks": {
       "url": "https://github.com/owntracks/android/releases/download/v2.6.0/owntracks-release-gms-420600069.apk",
@@ -426,12 +426,12 @@
       "resolvedAt": "2026-12-27T15:11:56.628Z"
     },
     "shizuku-next": {
-      "url": "https://github.com/rushiranpise/Shizuku-Next/releases/download/v14.0.47-next/shizuku-next.apk",
+      "url": "https://github.com/rushiranpise/Shizuku-Next/releases/download/v14.0.48-next/shizuku-next.apk",
       "source": "github",
-      "release": "v14.0.47-next",
+      "release": "v14.0.48-next",
       "asset": "shizuku-next.apk",
-      "size": 7770026,
-      "resolvedAt": "2026-12-27T15:11:56.991Z"
+      "size": 8204726,
+      "resolvedAt": "2026-12-29T12:46:11.421Z"
     },
     "simplex-chat": {
       "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-aarch64.apk",
