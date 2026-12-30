@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T12:46:15.463Z",
+  "fetchedAt": "2026-12-30T17:45:42.723Z",
   "apps": {
     "aegis": {
       "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
@@ -106,12 +106,12 @@
       "resolvedAt": "2026-12-27T15:11:36.036Z"
     },
     "done-launcher": {
-      "url": "https://github.com/hammer1900/done-launcher/releases/download/v1.2.0/app-release.apk",
+      "url": "https://github.com/hammer1900/done-launcher/releases/download/v1.2.1/app-release.apk",
       "source": "github",
-      "release": "v1.2.0",
+      "release": "v1.2.1",
       "asset": "app-release.apk",
-      "size": 25624457,
-      "resolvedAt": "2026-12-28T09:56:35.374Z"
+      "size": 3625931,
+      "resolvedAt": "2026-12-30T17:45:31.280Z"
     },
     "duckduckgo": {
       "url": "https://github.com/duckduckgo/Android/releases/download/5.308.0/duckduckgo-5.308.0-play-release.apk",
@@ -506,12 +506,12 @@
       "resolvedAt": "2026-12-27T15:12:02.533Z"
     },
     "unhook": {
-      "url": "https://github.com/hammer1900/unhook/releases/download/v0.4.1/unhook-v0.4.1-release.apk",
+      "url": "https://github.com/hammer1900/unhook/releases/download/v0.4.2/unhook-v0.4.2-release.apk",
       "source": "github",
-      "release": "v0.4.1",
-      "asset": "unhook-v0.4.1-release.apk",
+      "release": "v0.4.2",
+      "asset": "unhook-v0.4.2-release.apk",
       "size": 8719089,
-      "resolvedAt": "2026-12-27T15:12:02.918Z"
+      "resolvedAt": "2026-12-30T17:45:42.156Z"
     },
     "wg-tunnel": {
       "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-fdroid-v5.14.0-arm64.apk",
