@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T17:45:42.723Z",
+  "fetchedAt": "2026-12-30T23:45:19.106Z",
   "apps": {
     "aegis": {
       "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
@@ -450,12 +450,12 @@
       "resolvedAt": "2026-12-27T15:11:57.769Z"
     },
     "super-productivity": {
-      "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/app-play-release.apk",
+      "url": "https://github.com/super-productivity/super-productivity/releases/download/v21.0.0/app-play-release.apk",
       "source": "github",
-      "release": "v20.4.0",
+      "release": "v21.0.0",
       "asset": "app-play-release.apk",
-      "size": 19163929,
-      "resolvedAt": "2026-12-27T15:11:58.151Z"
+      "size": 19612667,
+      "resolvedAt": "2026-12-30T23:45:16.446Z"
     },
     "tailscale-android": {
       "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.7-t6e0a772fa-gcadacfb78/tailscale-android-universal-1.106.7.apk",
