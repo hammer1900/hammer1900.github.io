@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T23:45:19.106Z",
+  "fetchedAt": "2026-12-31T06:47:04.989Z",
   "apps": {
     "aegis": {
       "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
@@ -370,12 +370,12 @@
       "resolvedAt": "2026-12-27T15:11:53.124Z"
     },
     "pdf-tools": {
-      "url": "https://github.com/Karna14314/Pdf_Tools/releases/download/v1.3.229/pdftoolkit-opensource-v1.3.229.apk",
+      "url": "https://github.com/Karna14314/Pdf_Tools/releases/download/v1.3.230/pdftoolkit-opensource-v1.3.230.apk",
       "source": "github",
-      "release": "v1.3.229",
-      "asset": "pdftoolkit-opensource-v1.3.229.apk",
+      "release": "v1.3.230",
+      "asset": "pdftoolkit-opensource-v1.3.230.apk",
       "size": 45148386,
-      "resolvedAt": "2026-12-27T15:11:53.478Z"
+      "resolvedAt": "2026-12-31T06:46:59.929Z"
     },
     "phyphox": {
       "url": "https://f-droid.org/repo/de.rwth_aachen.phyphox_1030003.apk",
