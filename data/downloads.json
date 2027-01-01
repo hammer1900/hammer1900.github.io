@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:51:15.306Z",
+  "fetchedAt": "2027-01-01T11:23:59.073Z",
   "apps": {
     "aegis": {
       "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
@@ -370,12 +370,12 @@
       "resolvedAt": "2026-12-27T15:11:53.124Z"
     },
     "pdf-tools": {
-      "url": "https://github.com/Karna14314/Pdf_Tools/releases/download/v1.3.230/pdftoolkit-opensource-v1.3.230.apk",
+      "url": "https://github.com/Karna14314/Pdf_Tools/releases/download/v1.3.231/pdftoolkit-opensource-v1.3.231.apk",
       "source": "github",
-      "release": "v1.3.230",
-      "asset": "pdftoolkit-opensource-v1.3.230.apk",
+      "release": "v1.3.231",
+      "asset": "pdftoolkit-opensource-v1.3.231.apk",
       "size": 45148386,
-      "resolvedAt": "2026-12-31T06:46:59.929Z"
+      "resolvedAt": "2027-01-01T11:23:54.997Z"
     },
     "phyphox": {
       "url": "https://f-droid.org/repo/de.rwth_aachen.phyphox_1030003.apk",
@@ -402,12 +402,12 @@
       "resolvedAt": "2026-12-27T15:11:55.073Z"
     },
     "retro-music-player": {
-      "url": "https://github.com/RetroMusicPlayer/RetroMusicPlayer/releases/download/v7.0.3/app-fdroid-release.apk",
+      "url": "https://github.com/RetroMusicPlayer/RetroMusicPlayer/releases/download/v7.0.4/app-fdroid-release.apk",
       "source": "github",
-      "release": "v7.0.3",
+      "release": "v7.0.4",
       "asset": "app-fdroid-release.apk",
-      "size": 8877695,
-      "resolvedAt": "2026-12-27T15:11:55.432Z"
+      "size": 9044036,
+      "resolvedAt": "2027-01-01T11:23:55.880Z"
     },
     "retroarch": {
       "url": "https://f-droid.org/repo/com.retroarch_1597175267.apk",
