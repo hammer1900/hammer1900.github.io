@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T06:47:04.989Z",
+  "fetchedAt": "2027-01-01T02:51:15.306Z",
   "apps": {
     "aegis": {
       "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
@@ -466,12 +466,12 @@
       "resolvedAt": "2026-12-27T15:11:59.597Z"
     },
     "tasks-org": {
-      "url": "https://github.com/tasks/tasks/releases/download/15.16/tasks-fdroid-15.16.apk",
+      "url": "https://github.com/tasks/tasks/releases/download/15.16.1/tasks-fdroid-15.16.1.apk",
       "source": "github",
-      "release": "15.16",
-      "asset": "tasks-fdroid-15.16.apk",
-      "size": 26311868,
-      "resolvedAt": "2026-12-27T20:45:23.643Z"
+      "release": "15.16.1",
+      "asset": "tasks-fdroid-15.16.1.apk",
+      "size": 26364764,
+      "resolvedAt": "2027-01-01T02:51:13.023Z"
     },
     "termux": {
       "url": "https://f-droid.org/repo/com.termux_1002.apk",
