@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T20:00:39.064Z",
+  "fetchedAt": "2027-01-02T07:54:53.297Z",
   "apps": {
     "aegis": {
       "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
@@ -282,12 +282,12 @@
       "resolvedAt": "2026-12-27T15:11:47.764Z"
     },
     "morphe": {
-      "url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.13.0/morphe-manager-2.13.0.apk",
+      "url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.14.0/morphe-manager-2.14.0.apk",
       "source": "github",
-      "release": "v2.13.0",
-      "asset": "morphe-manager-2.13.0.apk",
-      "size": 48301546,
-      "resolvedAt": "2026-12-27T15:11:48.140Z"
+      "release": "v2.14.0",
+      "asset": "morphe-manager-2.14.0.apk",
+      "size": 49416991,
+      "resolvedAt": "2027-01-02T07:54:46.356Z"
     },
     "myne": {
       "url": "https://github.com/Pool-Of-Tears/Myne/releases/download/v5.2.0/Myne-v5.2.0.apk",
@@ -426,12 +426,12 @@
       "resolvedAt": "2026-12-27T15:11:56.628Z"
     },
     "shizuku-next": {
-      "url": "https://github.com/rushiranpise/Shizuku-Next/releases/download/v14.0.48-next/shizuku-next.apk",
+      "url": "https://github.com/rushiranpise/Shizuku-Next/releases/download/v14.0.49-next/shizuku-next.apk",
       "source": "github",
-      "release": "v14.0.48-next",
+      "release": "v14.0.49-next",
       "asset": "shizuku-next.apk",
-      "size": 8204726,
-      "resolvedAt": "2026-12-29T12:46:11.421Z"
+      "size": 8399903,
+      "resolvedAt": "2027-01-02T07:54:50.128Z"
     },
     "simplex-chat": {
       "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-aarch64.apk",
@@ -466,12 +466,12 @@
       "resolvedAt": "2026-12-27T15:11:59.597Z"
     },
     "tasks-org": {
-      "url": "https://github.com/tasks/tasks/releases/download/15.16.1/tasks-fdroid-15.16.1.apk",
+      "url": "https://github.com/tasks/tasks/releases/download/15.16.2/tasks-fdroid-15.16.2.apk",
       "source": "github",
-      "release": "15.16.1",
-      "asset": "tasks-fdroid-15.16.1.apk",
+      "release": "15.16.2",
+      "asset": "tasks-fdroid-15.16.2.apk",
       "size": 26364764,
-      "resolvedAt": "2027-01-01T02:51:13.023Z"
+      "resolvedAt": "2027-01-02T07:54:51.457Z"
     },
     "termux": {
       "url": "https://f-droid.org/repo/com.termux_1002.apk",
@@ -514,12 +514,12 @@
       "resolvedAt": "2026-12-30T17:45:42.156Z"
     },
     "wg-tunnel": {
-      "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-fdroid-v5.14.0-arm64.apk",
+      "url": "https://github.com/wgtunnel/android/releases/download/5.15.0/wgtunnel-fdroid-v5.15.0-arm64.apk",
       "source": "github",
-      "release": "5.14.0",
-      "asset": "wgtunnel-fdroid-v5.14.0-arm64.apk",
-      "size": 19855474,
-      "resolvedAt": "2026-12-27T15:12:03.303Z"
+      "release": "5.15.0",
+      "asset": "wgtunnel-fdroid-v5.15.0-arm64.apk",
+      "size": 21229385,
+      "resolvedAt": "2027-01-02T07:54:52.936Z"
     },
     "wikipedia": {
       "url": "https://github.com/wikimedia/apps-android-wikipedia/releases/download/latest/app-alpha-universal-release.apk",
